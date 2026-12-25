@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Brightness-Aware QR Code Detection under Low Light: code and data"
+title: "Brightness-Aware Classical-First Cascade for QR Code Decoding under Low Light: code and data"
 authors:
   - family-names: Mahmoudian
     given-names: Negar
@@ -13,5 +13,5 @@ authors:
     given-names: Soo See
     affiliation: "Universiti Malaysia Sarawak (UNIMAS)"
 license: MIT
-repository-code: "https://github.com/<your-username>/qr-lowlight-routing"
-date-released: 2026-10-27
+repository-code: "https://github.com/negnegi/QRCODE_LOWLIGHT_RESEARCH"
+date-released: 2026-12-25
