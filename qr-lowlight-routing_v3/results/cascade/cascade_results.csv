@@ -1,0 +1,702 @@
+﻿dataset,group,file,code_id,width,height,mean_grey,route,fallback,baseline,baseline_ms,baseline_320,baseline_320_ms,proposed_full,proposed_full_ms,proposed,proposed_ms,wechat,wechat_ms,hybrid,hybrid_ms
+ZXing,qrcode-1,1.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,145.5,none,False,correct,25.092,correct,14.585,correct,25.451,correct,18.603,correct,19.945,correct,18.603
+ZXing,qrcode-1,10.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,127.6,none,False,correct,27.371,correct,15.042,correct,24.145,correct,17.675,correct,24.031,correct,17.675
+ZXing,qrcode-1,11.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,138.3,none,True,correct,25.839,miss,19.342,correct,25.801,miss,18.429,correct,19.802,correct,31.673
+ZXing,qrcode-1,12.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,120.5,none,False,correct,30.293,correct,13.315,correct,25.701,correct,15.67,correct,21.463,correct,15.67
+ZXing,qrcode-1,13.png,zx:http://google.com/gwt/n?u=bluenile.com,640,480,138.8,none,True,miss,23.017,miss,13.506,miss,26.565,miss,14.553,correct,19.792,correct,33.707
+ZXing,qrcode-1,14.png,zx:http://google.com/gwt/n?u=bluenile.com,640,480,128.7,none,True,miss,32.128,miss,12.131,miss,22.986,miss,15.772,correct,20.24,correct,93.78
+ZXing,qrcode-1,15.png,zx:http://google.com/gwt/n?u=bluenile.com,640,480,130.2,none,True,miss,23.941,miss,17.406,miss,30.76,miss,17.875,correct,28.105,correct,34.758
+ZXing,qrcode-1,16.png,"zx:Sean Owen
+srowen@google.com
+917-364-2918
+http://awesome-thoughts.com",640,480,90.8,clahe,True,miss,43.351,miss,22.218,miss,36.875,miss,17.262,correct,26.851,correct,33.074
+ZXing,qrcode-1,17.png,"zx:Sean Owen
+srowen@google.com
+917-364-2918
+http://awesome-thoughts.com",640,480,85.8,clahe,True,correct,25.833,miss,16.82,miss,26.158,miss,10.826,correct,28.213,correct,23.602
+ZXing,qrcode-1,18.png,"zx:Sean Owen
+srowen@google.com
+917-364-2918
+http://awesome-thoughts.com",640,480,92.1,clahe,True,correct,24.169,miss,16.217,miss,11.157,miss,18.125,correct,28.703,correct,30.406
+ZXing,qrcode-1,19.png,"zx:Sean Owen
+srowen@google.com
+917-364-2918
+http://awesome-thoughts.com",640,480,132.1,none,True,miss,7.85,miss,14.051,miss,9.465,miss,12.01,correct,20.327,correct,97.881
+ZXing,qrcode-1,2.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,128.8,none,False,correct,28.53,correct,12.679,correct,20.632,correct,16.171,correct,22.881,correct,16.171
+ZXing,qrcode-1,20.png,"zx:Sean Owen
+srowen@google.com
+917-364-2918
+http://awesome-thoughts.com",640,480,136.7,none,True,miss,30.21,miss,7.872,miss,22.922,miss,18.424,correct,23.936,correct,30.928
+ZXing,qrcode-1,3.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,143.6,none,True,correct,24.945,miss,15.296,correct,22.766,miss,14.238,correct,23.523,correct,26.584
+ZXing,qrcode-1,4.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,132.0,none,False,correct,32.821,correct,13.584,correct,27.432,correct,13.94,correct,20.016,correct,13.94
+ZXing,qrcode-1,5.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,130.8,none,False,correct,29.331,correct,18.137,correct,21.933,correct,15.56,correct,19.228,correct,15.56
+ZXing,qrcode-1,6.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,142.0,none,False,correct,30.856,correct,14.959,correct,22.226,correct,17.387,correct,16.779,correct,17.387
+ZXing,qrcode-1,7.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,127.7,none,True,miss,23.209,miss,13.851,miss,24.175,miss,14.551,correct,14.252,correct,25.462
+ZXing,qrcode-1,8.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,136.0,none,True,miss,26.731,miss,13.644,miss,22.541,miss,13.225,correct,28.056,correct,23.895
+ZXing,qrcode-1,9.png,zx:MEBKM:URL:http\://en.wikipedia.org/wiki/Main_Page;;,640,480,133.4,none,True,correct,30.246,miss,14.486,correct,27.379,miss,14.847,correct,19.348,correct,30.165
+ZXing,qrcode-2,1.png,"zx:When we at WRT talk about \""text,\"" we are generally talking about a particular kind of readable information encoding - and readable is a complex proposition. Text may be stylized in a way we are unfamiliar with, as in blackletter - it may be interspersed with some markup we don\'t understand, such as HTML - it may be be a substitution system we aren\'t familiar with, such as braille or morse code - or it may be a system that, while technically human-readable, isn\'t particularly optimized for reading by humans, as with barcodes (although barcodes can be read).",404,404,148.4,none,True,miss,57.102,miss,37.298,miss,34.318,miss,38.271,correct,29.065,correct,56.909
+ZXing,qrcode-2,10.png,"zx:Google モバイル
+http://google.jp",77,77,125.0,none,True,miss,7.569,miss,7.067,miss,7.137,miss,7.119,enc_error,5.161,enc_error,9.605
+ZXing,qrcode-2,11.png,"zx:BEGIN:VCARD
+N:Kennedy;Steve
+TEL:+44 (0)7775 755503
+ADR;HOME:;;Flat 2, 43 Howitt Road, Belsize Park;London;;NW34LU;UK
+ORG:NetTek Ltd;
+TITLE:Consultant
+EMAIL:steve@nettek.co.uk
+URL:www.nettek.co.uk
+EMAIL;IM:MSN:steve@gbnet.net
+NOTE:Testing 1 2 3
+BDAY:19611105
+END:VCARD",130,130,133.6,none,True,miss,7.756,miss,8.904,miss,7.491,miss,6.819,correct,5.743,correct,10.83
+ZXing,qrcode-2,12.png,zx:The 2005 USGS aerial photography of the Washington Monument is censored.,256,256,196.1,none,True,miss,6.509,miss,6.788,miss,6.959,miss,11.023,correct,17.959,correct,28.373
+ZXing,qrcode-2,13.png,zx:The 2005 USGS aerial photograph of the Washington Monument is censored.,256,256,162.3,none,True,miss,9.29,miss,7.56,miss,6.756,miss,7.827,miss,167.459,miss,172.672
+ZXing,qrcode-2,14.png,zx:http://bbc.co.uk/programmes,429,429,137.6,none,False,correct,20.874,correct,16.573,correct,25.566,correct,17.496,correct,25.931,correct,17.496
+ZXing,qrcode-2,15.png,"zx:In 25 words or less in the comments, below, tell us how QR codes will make the world less ordinary.",535,382,97.4,clahe,False,correct,22.839,correct,15.64,correct,24.515,correct,17.769,correct,22.11,correct,17.769
+ZXing,qrcode-2,16.png,"zx:[外側QRコード]
+ 
+*ﾀﾞﾌﾞﾙQR*
+http://d-qr.net/ex/",260,260,173.6,none,False,charset,13.297,charset,13.369,charset,11.954,charset,12.912,enc_error,16.931,charset,12.912
+ZXing,qrcode-2,17.png,"zx:ﾃﾞｻﾞｲﾝQR
+http://d-qr.net/ex/",220,220,175.8,none,False,charset,11.509,charset,15.793,charset,12.047,charset,12.122,enc_error,9.602,charset,12.122
+ZXing,qrcode-2,18.png,"zx:*ﾃﾞｻﾞｲﾝQR*     
+http://d-qr.net/ex/",220,220,172.3,none,False,charset,11.161,charset,13.454,charset,12.596,charset,14.948,enc_error,11.468,charset,14.948
+ZXing,qrcode-2,19.png,"zx:*ﾃﾞｻﾞｲﾝQR*    
+http://d-qr.net/ex/",219,219,160.1,none,False,charset,12.42,charset,15.864,charset,12.839,charset,12.19,enc_error,12.637,charset,12.19
+ZXing,qrcode-2,2.png,"zx:LANDBYASCARC   PERCEPTIBLEC EEK,OOZI GITSWAYTHROU  AWILDERNESSOFBESUPPOSED,I  CANT,ORATL ASTDWARFISH.NO REESOFANYM  NITUDEARETOBESOMEMISERA  EFRAMEBUIL I GS,TENANTED, U INGSUMMER   THEFUGITIVE;BUTTHEWHO  ISLAND,WI H   EXCEPTIONOFT   W STERNPOI  ,ANDALINEOFLLIAMLEGR   .HEWASOF N    ENTHUGUENOTF    Y ANDHADON  BEENWEALTHTIONCONSE  ENTUPONH SD   STERS,HELEFTNE   LE NS,THEC   OFHISFOREOUTHCARO   A.THISISLA    AVERYSINGULARO    TCONSISTSO  ITTLEELSEDSAQUART   FAMILE. TI   PARATEDFROMTHEMA   AN BYASCAR   YPERCEPTERESORT     MARSH EN   EVEGETATION,ASMIGH   SU POSED,   CANT,ORATREMITY,      ORT OULTRIESTANDS,ANDWHEREARESOM MIS      FRAMEBUIFEVER,MAYBE      INDEED,                TO;BUTT      EISLAND,WITNYYEARSAGO,IC    ACTED                    LLIAM    AND.HEWASOFANNESHADREDUCEDHIM OWA                       IONC NSEQUENTUPONHISDSIDENCEATSULLIVA \'S                          HC ROLINA.THISISLANOUTTHR    LESLON .        THATN  OINTE        U RTEROF    E.ITISTHROU       ERNE       DSANDSLI  ,AFAVOR        TOFT       HEN.T",516,516,148.3,none,True,miss,39.948,miss,36.706,miss,61.422,miss,27.496,correct,46.365,correct,51.617
+ZXing,qrcode-2,20.png,"zx:*ﾃﾞｻﾞｲﾝQR*
+http://d-qr.net/ex/",206,204,174.9,none,False,charset,11.074,charset,12.456,charset,11.42,charset,13.617,enc_error,9.052,charset,13.617
+ZXing,qrcode-2,21.png,"zx:*ﾃﾞｻﾞｲﾝQR*  
+http://d-qr.net/ex/",203,200,152.7,none,False,charset,13.731,charset,10.908,charset,10.788,charset,12.692,enc_error,9.84,charset,12.692
+ZXing,qrcode-2,22.png,zx:http://www.hotpepper.jp/mobile/cgi-bin/MBLC80100.cgi?SA=00&Z=AG&vos=hpp064&uid=NULLGWDOCOMO,217,214,145.2,none,True,miss,14.412,miss,13.593,miss,14.27,miss,17.737,correct,9.608,correct,25.082
+ZXing,qrcode-2,23.png,zx:http://aniful.jp/pr/,237,184,163.2,none,False,correct,12.778,correct,11.328,correct,15.478,correct,11.675,correct,8.694,correct,11.675
+ZXing,qrcode-2,24.png,"zx:*ﾃﾞｻﾞｲﾝQR* 
+http://d-qr.net/ex/",107,104,188.0,none,False,charset,9.286,charset,12.801,charset,11.817,charset,9.951,enc_error,6.135,charset,9.951
+ZXing,qrcode-2,25.png,zx:MEBKM:TITLE:;URL:http://d.kaywa.com/2020400102;;,113,109,204.6,none,True,miss,10.949,miss,10.652,miss,13.684,miss,12.777,correct,5.206,correct,16.266
+ZXing,qrcode-2,26.png,"zx:<ﾃﾞｻﾞｲﾝQR> 
+ｲﾗｽﾄ入りｶﾗｰQRｺｰﾄﾞ
+http://d-qr.net/ex/",112,108,184.6,none,False,charset,9.926,charset,10.205,charset,9.836,charset,11.886,enc_error,8.116,charset,11.886
+ZXing,qrcode-2,27.png,"zx:*ﾃﾞｻﾞｲﾝQR*   
+http://d-qr.net/ex/",111,113,163.8,none,True,miss,9.843,miss,9.668,miss,10.909,miss,12.79,enc_error,4.771,enc_error,16.083
+ZXing,qrcode-2,28.png,zx:http://www.webtech.co.jp/k/,468,440,194.5,none,False,correct,16.618,correct,13.767,correct,20.352,correct,16.595,correct,19.478,correct,16.595
+ZXing,qrcode-2,29.png,"zx:http://live.fdgm.jp/u/event/hype/hype_top.html 
+
+MEBKM:TITLE:hypeモバイル;URL:http\://live.fdgm.jp/u/event/hype/hype_top.html;;",116,116,165.6,none,False,charset,10.172,charset,12.051,charset,10.699,charset,10.944,enc_error,5.394,charset,10.944
+ZXing,qrcode-2,30.png,zx:MECARD:N:測試;;,350,350,186.3,none,False,correct,19.354,correct,14.016,correct,16.52,correct,16.156,correct,19.708,correct,16.156
+ZXing,qrcode-2,31.png,zx:今度のバージョンでは文章の暗号化ができます。,409,576,187.6,none,True,enc_error,26.099,enc_error,17.341,enc_error,21.344,enc_error,16.609,enc_error,39.394,enc_error,29.884
+ZXing,qrcode-2,32.png,"zx:BEGIN:VCARD
+N:Kennedy;Steve
+TEL:+44 (0)7775 755503
+ADR;HOME:;;Flat 2, 43 Howitt Road, Belsize Park;London;;NW34LU;UK
+ORG:NetTek Ltd;
+TITLE:Consultant
+EMAIL:steve@nettek.co.uk
+URL:www.nettek.co.uk
+EMAIL;IM:MSN:steve@gbnet.net
+NOTE:Testing 1 2 3
+BDAY:19611105
+END:VCARD",65,65,133.6,none,True,miss,18.828,miss,8.53,miss,7.611,miss,7.737,correct,4.719,correct,10.544
+ZXing,qrcode-2,33.png,zx:AD:SUB:阿;;,87,107,194.4,none,True,enc_error,17.647,enc_error,9.34,enc_error,8.707,enc_error,9.019,enc_error,5.062,enc_error,11.782
+ZXing,qrcode-2,34.png,zx:http://www.google.com/,99,99,180.0,none,False,correct,12.717,correct,9.125,correct,9.298,correct,8.893,correct,5.836,correct,8.893
+ZXing,qrcode-2,35.png,zx:http://www.google.com/,99,99,180.0,none,False,correct,8.54,correct,8.182,correct,12.754,correct,8.616,correct,3.293,correct,8.616
+ZXing,qrcode-2,36.png,zx:Morden,203,203,187.7,none,False,correct,9.32,correct,9.847,correct,9.069,correct,9.113,correct,13.248,correct,9.113
+ZXing,qrcode-2,4.png,zx:http://wwws.keihin.ktr.mlit.go.jp/keitai/,800,600,89.8,clahe,False,correct,40.638,correct,12.868,correct,43.88,correct,19.417,correct,24.881,correct,19.417
+ZXing,qrcode-2,5.png,zx:2021200000,480,360,105.3,none,True,miss,15.338,miss,12.702,miss,19.652,miss,13.84,correct,38.558,correct,39.397
+ZXing,qrcode-2,6.png,zx:http://d.kaywa.com/20207100,1280,960,110.9,none,False,correct,90.254,correct,16.839,correct,97.562,correct,19.525,correct,29.171,correct,19.525
+ZXing,qrcode-2,7.png,zx:BIZCARD:N:Todd;X:Ogasawara;T:Tech Geek;C:MobileViews.com;A:MobileTown USA;E:editor@mobileviews.com;;,255,394,214.2,none,False,correct,23.651,correct,15.877,correct,17.258,correct,20.589,correct,15.888,correct,20.589
+ZXing,qrcode-2,8.png,zx:http://staticrooster.com,330,341,188.9,none,False,correct,11.928,correct,15.486,correct,12.645,correct,12.71,correct,16.804,correct,12.71
+ZXing,qrcode-2,9.png,zx:Morden,203,203,188.3,none,False,correct,9.689,correct,10.789,correct,10.84,correct,9.312,correct,10.003,correct,9.312
+ZXing,qrcode-3,01.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,119.6,none,False,correct,15.363,correct,12.598,correct,12.172,correct,11.738,correct,14.461,correct,11.738
+ZXing,qrcode-3,02.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,121.7,none,False,correct,14.076,correct,15.199,correct,17.81,correct,21.38,correct,15.014,correct,21.38
+ZXing,qrcode-3,03.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,116.5,none,False,correct,13.136,correct,13.277,correct,17.855,correct,14.207,correct,8.182,correct,14.207
+ZXing,qrcode-3,04.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,115.6,none,False,correct,14.84,correct,13.951,correct,14.03,correct,12.42,correct,16.221,correct,12.42
+ZXing,qrcode-3,05.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,118.3,none,False,correct,14.78,correct,11.503,correct,13.454,correct,12.548,correct,10.645,correct,12.548
+ZXing,qrcode-3,06.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,123.6,none,False,correct,13.322,correct,12.094,correct,13.138,correct,21.537,correct,9.793,correct,21.537
+ZXing,qrcode-3,07.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,127.6,none,True,miss,10.794,miss,10.641,miss,10.627,miss,14.175,correct,16.449,correct,30.429
+ZXing,qrcode-3,08.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,119.0,none,False,correct,11.634,correct,14.765,correct,13.979,correct,11.814,correct,8.919,correct,11.814
+ZXing,qrcode-3,09.png,"zx:http://arnaud.sahuguet.com/graffiti/test.php?ll=-74.00309961503218,40.74102573163046,0",240,240,122.0,none,False,correct,13.013,correct,11.774,correct,12.012,correct,11.679,correct,9.301,correct,11.679
+ZXing,qrcode-3,10.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,127.8,none,False,correct,13.345,correct,11.388,correct,11.959,correct,15.14,correct,7.49,correct,15.14
+ZXing,qrcode-3,11.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,120.1,none,False,correct,11.066,correct,12.319,correct,11.247,correct,10.988,correct,8.251,correct,10.988
+ZXing,qrcode-3,12.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,116.8,none,False,correct,13.327,correct,10.702,correct,12.147,correct,12.37,correct,7.548,correct,12.37
+ZXing,qrcode-3,13.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,132.1,none,False,correct,12.733,correct,9.802,correct,10.028,correct,10.185,correct,7.469,correct,10.185
+ZXing,qrcode-3,14.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,122.6,none,True,miss,9.257,miss,12.901,miss,11.721,miss,9.93,correct,8.261,correct,17.835
+ZXing,qrcode-3,15.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,127.2,none,False,correct,12.807,correct,10.502,correct,11.253,correct,10.463,correct,7.173,correct,10.463
+ZXing,qrcode-3,16.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,121.9,none,True,miss,11.164,miss,12.991,miss,10.788,miss,11.274,correct,7.977,correct,19.701
+ZXing,qrcode-3,17.png,"zx:MECARD:N:Google 411,;TEL:18665881077;;",240,240,122.5,none,False,correct,13.696,correct,12.014,correct,11.271,correct,10.945,correct,8.774,correct,10.945
+ZXing,qrcode-3,18.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,131.8,none,False,correct,15.728,correct,12.13,correct,12.314,correct,13.4,correct,8.83,correct,13.4
+ZXing,qrcode-3,19.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,129.7,none,False,correct,14.418,correct,11.94,correct,13.85,correct,13.595,correct,10.036,correct,13.595
+ZXing,qrcode-3,20.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,136.0,none,False,correct,13.996,correct,12.824,correct,12.823,correct,15.337,correct,9.314,correct,15.337
+ZXing,qrcode-3,21.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,129.6,none,True,miss,10.878,miss,11.103,miss,11.151,miss,12.361,miss,106.459,miss,144.192
+ZXing,qrcode-3,22.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,134.1,none,True,miss,12.974,miss,13.81,miss,12.375,miss,11.681,correct,69.425,correct,73.677
+ZXing,qrcode-3,23.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,131.1,none,True,miss,11.084,miss,13.569,miss,12.33,miss,11.8,miss,215.252,miss,118.672
+ZXing,qrcode-3,24.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,130.0,none,False,correct,13.834,correct,14.47,correct,13.477,correct,15.685,correct,35.038,correct,15.685
+ZXing,qrcode-3,25.png,"zx:UI office hours signup
+http://www.corp.google.com/sparrow/ui_office_hours/",240,240,140.4,none,False,correct,13.069,correct,13.469,correct,12.985,correct,12.146,correct,12.778,correct,12.146
+ZXing,qrcode-3,26.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,131.2,none,False,correct,10.932,correct,11.489,correct,11.891,correct,14.801,correct,8.117,correct,14.801
+ZXing,qrcode-3,27.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,137.0,none,False,correct,11.271,correct,10.901,correct,15.797,correct,11.065,correct,7.565,correct,11.065
+ZXing,qrcode-3,28.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,145.5,none,False,correct,12.184,correct,13.418,correct,11.947,correct,10.416,correct,6.834,correct,10.416
+ZXing,qrcode-3,29.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,129.5,none,False,correct,12.187,correct,13.249,correct,10.989,correct,11.895,correct,7.82,correct,11.895
+ZXing,qrcode-3,30.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,131.9,none,False,correct,12.896,correct,10.893,correct,10.795,correct,11.456,correct,9.801,correct,11.456
+ZXing,qrcode-3,31.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,132.6,none,False,correct,11.727,correct,10.698,correct,11.81,correct,11.788,correct,8.139,correct,11.788
+ZXing,qrcode-3,32.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,128.8,none,False,correct,16.258,correct,11.896,correct,11.445,correct,14.207,correct,6.496,correct,14.207
+ZXing,qrcode-3,33.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,130.3,none,False,correct,10.853,correct,10.862,correct,14.16,correct,12.238,correct,8.027,correct,12.238
+ZXing,qrcode-3,34.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,131.7,none,False,correct,11.849,correct,13.355,correct,12.105,correct,10.909,correct,7.214,correct,10.909
+ZXing,qrcode-3,35.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,120.5,none,False,correct,13.431,correct,13.405,correct,12.152,correct,11.352,correct,8.46,correct,11.352
+ZXing,qrcode-3,36.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,135.9,none,False,correct,13.911,correct,10.725,correct,11.053,correct,13.518,correct,9.07,correct,13.518
+ZXing,qrcode-3,37.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,122.6,none,False,correct,12.607,correct,11.97,correct,11.34,correct,12.378,correct,10.968,correct,12.378
+ZXing,qrcode-3,38.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,127.6,none,False,correct,11.456,correct,11.237,correct,13.395,correct,13.493,correct,7.269,correct,13.493
+ZXing,qrcode-3,39.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,126.1,none,False,correct,11.406,correct,11.884,correct,14.802,correct,11.163,correct,8.658,correct,11.163
+ZXing,qrcode-3,40.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,127.6,none,False,correct,12.787,correct,13.336,correct,11.801,correct,12.36,correct,9.933,correct,12.36
+ZXing,qrcode-3,41.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,128.2,none,False,correct,11.865,correct,11.27,correct,11.877,correct,14.245,correct,8.424,correct,14.245
+ZXing,qrcode-3,42.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,128.9,none,False,correct,10.595,correct,11.456,correct,12.747,correct,12.084,correct,10.431,correct,12.084
+ZXing,qrcode-4,01.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,120.2,none,True,miss,11.649,miss,11.069,miss,12.677,miss,15.216,correct,6.529,correct,22.497
+ZXing,qrcode-4,02.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,102.2,none,False,correct,10.869,correct,13.201,correct,12.994,correct,10.41,correct,8.187,correct,10.41
+ZXing,qrcode-4,03.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,102.0,none,False,correct,14.529,correct,10.516,correct,11.592,correct,10.522,correct,8.797,correct,10.522
+ZXing,qrcode-4,04.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,97.2,clahe,True,miss,11.704,miss,15.026,miss,12.638,miss,13.968,correct,6.374,correct,20.854
+ZXing,qrcode-4,05.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,93.0,clahe,True,miss,10.832,miss,11.281,miss,12.351,miss,10.563,miss,63.365,miss,67.635
+ZXing,qrcode-4,06.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,102.3,none,True,miss,19.346,miss,10.198,miss,12.294,miss,16.278,miss,73.039,miss,86.324
+ZXing,qrcode-4,07.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,102.1,none,True,miss,15.308,miss,14.588,miss,11.22,miss,10.854,correct,11.859,correct,24.683
+ZXing,qrcode-4,08.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,95.3,clahe,True,miss,10.47,miss,10.061,miss,10.977,miss,13.842,miss,71.842,miss,88.059
+ZXing,qrcode-4,09.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,88.4,clahe,True,miss,11.902,miss,12.272,miss,12.415,miss,14.4,correct,8.066,correct,23.824
+ZXing,qrcode-4,10.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,84.7,clahe,False,correct,11.492,correct,14.774,correct,12.022,correct,12.021,correct,8.348,correct,12.021
+ZXing,qrcode-4,11.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,114.8,none,True,miss,12.101,miss,9.563,miss,10.686,miss,9.811,correct,7.945,correct,18.208
+ZXing,qrcode-4,12.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,111.0,none,False,correct,16.526,correct,11.783,correct,11.812,correct,11.642,correct,14.269,correct,11.642
+ZXing,qrcode-4,13.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,102.3,none,True,miss,10.943,miss,12.394,miss,11.743,miss,13.5,miss,71.047,miss,88.473
+ZXing,qrcode-4,14.png,"zx:Google Print Ads - T.G.I.A.F. - January 31, 2008",240,240,101.0,none,True,miss,17.922,miss,15.353,miss,11.473,miss,10.993,correct,8.021,correct,18.855
+ZXing,qrcode-4,15.png,zx:http://code.google.com,240,240,122.2,none,False,correct,13.139,correct,11.718,correct,11.402,correct,10.982,correct,9.565,correct,10.982
+ZXing,qrcode-4,16.png,zx:http://code.google.com,240,240,126.5,none,False,correct,14.164,correct,11.913,correct,11.505,correct,14.677,correct,8.087,correct,14.677
+ZXing,qrcode-4,17.png,zx:http://code.google.com,240,240,126.3,none,True,miss,8.391,miss,8.727,miss,8.222,miss,9.541,correct,11.336,correct,17.927
+ZXing,qrcode-4,18.png,zx:http://code.google.com,240,240,107.7,none,False,correct,10.566,correct,12.591,correct,12.385,correct,11.369,correct,7.056,correct,11.369
+ZXing,qrcode-4,19.png,zx:http://code.google.com,240,240,106.1,none,False,correct,10.959,correct,15.508,correct,11.312,correct,10.975,correct,8.843,correct,10.975
+ZXing,qrcode-4,20.png,zx:http://code.google.com,240,240,108.4,none,False,correct,12.426,correct,10.98,correct,11.291,correct,11.553,correct,6.886,correct,11.553
+ZXing,qrcode-4,21.png,zx:http://code.google.com,240,240,93.0,clahe,True,miss,14.491,miss,13.364,miss,10.783,miss,10.581,correct,7.611,correct,21.882
+ZXing,qrcode-4,22.png,zx:http://code.google.com,240,240,94.0,clahe,True,miss,10.875,miss,10.773,miss,11.269,miss,13.358,correct,7.988,correct,19.699
+ZXing,qrcode-4,23.png,zx:http://code.google.com,240,240,83.1,clahe,True,miss,11.258,miss,13.395,miss,11.467,miss,10.801,correct,8.707,correct,19.274
+ZXing,qrcode-4,24.png,zx:http://code.google.com,240,240,74.3,clahe,True,miss,12.97,miss,11.632,miss,12.193,miss,14.013,correct,10.146,correct,22.201
+ZXing,qrcode-4,25.png,zx:http://code.google.com,240,240,95.0,clahe,False,correct,10.335,correct,10.139,correct,16.929,correct,14.873,correct,9.515,correct,14.873
+ZXing,qrcode-4,26.png,zx:http://code.google.com,240,240,103.6,none,True,miss,9.221,miss,9.618,miss,13.126,miss,9.782,correct,6.933,correct,17.084
+ZXing,qrcode-4,27.png,zx:http://code.google.com,240,240,83.0,clahe,True,miss,10.684,miss,13.307,miss,11.103,miss,10.471,correct,6.556,correct,18.108
+ZXing,qrcode-4,28.png,zx:http://code.google.com,240,240,92.1,clahe,True,miss,10.325,miss,9.61,miss,11.312,miss,9.866,correct,7.656,correct,23.487
+ZXing,qrcode-4,29.png,zx:http://code.google.com,240,240,104.7,none,True,miss,10.13,miss,9.827,miss,10.882,miss,10.57,correct,10.22,correct,22.595
+ZXing,qrcode-4,30.png,zx:http://code.google.com,240,240,93.4,clahe,True,miss,10.081,miss,12.43,miss,10.251,miss,11.92,miss,59.293,miss,68.26
+ZXing,qrcode-4,31.png,zx:http://code.google.com,240,240,104.8,none,True,miss,14.848,miss,10.016,miss,10.566,miss,11.688,miss,60.172,miss,71.633
+ZXing,qrcode-4,32.png,zx:http://code.google.com,240,240,106.6,none,True,miss,10.967,miss,13.489,miss,11.984,miss,11.223,miss,75.078,miss,92.413
+ZXing,qrcode-4,33.png,zx:http://code.google.com,240,240,108.0,none,True,miss,18.774,miss,12.343,miss,11.924,miss,12.883,miss,74.129,miss,90.961
+ZXing,qrcode-4,34.png,zx:http://code.google.com,240,240,83.1,clahe,True,miss,13.187,miss,10.02,miss,10.198,miss,13.24,correct,8.904,correct,22.367
+ZXing,qrcode-4,35.png,zx:http://code.google.com/p/zxing/,240,240,109.9,none,False,correct,10.727,correct,12.273,correct,11.701,correct,11.349,correct,8.248,correct,11.349
+ZXing,qrcode-4,36.png,zx:http://code.google.com/p/zxing/,240,240,110.6,none,False,correct,13.145,correct,14.668,correct,11.366,correct,12.249,correct,7.763,correct,12.249
+ZXing,qrcode-4,37.png,zx:http://code.google.com/p/zxing/,240,240,120.5,none,True,miss,12.826,miss,11.37,miss,11.797,miss,14.365,correct,8.216,correct,21.655
+ZXing,qrcode-4,38.png,zx:http://code.google.com/p/zxing/,240,240,103.0,none,False,correct,12.087,correct,11.131,correct,13.743,correct,10.782,correct,8.255,correct,10.782
+ZXing,qrcode-4,39.png,zx:http://code.google.com/p/zxing/,240,240,110.8,none,False,correct,11.933,correct,12.944,correct,11.692,correct,12.355,correct,7.01,correct,12.355
+ZXing,qrcode-4,40.png,zx:http://code.google.com/p/zxing/,240,240,106.6,none,True,miss,10.924,miss,16.085,miss,11.092,miss,11.308,correct,7.627,correct,19.11
+ZXing,qrcode-4,41.png,zx:http://code.google.com/p/zxing/,240,240,111.4,none,True,miss,13.387,miss,10.849,miss,10.995,miss,11.493,correct,66.548,correct,67.506
+ZXing,qrcode-4,42.png,zx:http://code.google.com/p/zxing/,240,240,108.0,none,False,correct,11.517,correct,11.201,correct,10.368,correct,11.202,correct,6.825,correct,11.202
+ZXing,qrcode-4,43.png,zx:http://code.google.com/p/zxing/,240,240,109.6,none,True,miss,12.408,miss,10.437,miss,10.251,miss,11.358,correct,9.136,correct,17.576
+ZXing,qrcode-4,44.png,zx:http://code.google.com/p/zxing/,240,240,105.9,none,False,correct,12.68,correct,10.647,correct,10.043,correct,10.153,correct,6.988,correct,10.153
+ZXing,qrcode-4,45.png,zx:http://code.google.com/p/zxing/,240,240,107.4,none,False,correct,11.314,correct,10.959,correct,10.453,correct,10.022,correct,11.904,correct,10.022
+ZXing,qrcode-4,46.png,zx:http://code.google.com/p/zxing/,240,240,109.8,none,False,correct,10.137,correct,10.81,correct,10.464,correct,12.607,correct,7.228,correct,12.607
+ZXing,qrcode-4,47.png,zx:http://code.google.com/p/zxing/,240,240,103.5,none,False,correct,10.002,correct,11.232,correct,12.231,correct,11.959,correct,5.963,correct,11.959
+ZXing,qrcode-4,48.png,zx:http://code.google.com/p/zxing/,240,240,104.7,none,True,miss,8.455,miss,8.823,miss,9.652,miss,10.227,correct,6.495,correct,16.843
+ZXing,qrcode-5,01.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,97.2,clahe,False,correct,11.516,correct,13.19,correct,13.39,correct,11.948,correct,7.624,correct,11.948
+ZXing,qrcode-5,02.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,112.5,none,False,correct,11.136,correct,12.007,correct,13.949,correct,11.906,correct,7.86,correct,11.906
+ZXing,qrcode-5,03.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,103.9,none,False,correct,15.135,correct,13.479,correct,10.908,correct,11.249,correct,6.583,correct,11.249
+ZXing,qrcode-5,04.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,116.2,none,False,correct,14.065,correct,11.353,correct,11.594,correct,12.18,correct,10.757,correct,12.18
+ZXing,qrcode-5,05.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,111.6,none,False,correct,12.48,correct,11.541,correct,12.025,correct,13.776,correct,8.536,correct,13.776
+ZXing,qrcode-5,06.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,118.1,none,True,miss,10.176,miss,10.2,miss,14.126,miss,10.602,correct,9.268,correct,19.098
+ZXing,qrcode-5,07.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,129.0,none,False,correct,13.335,correct,11.277,correct,11.477,correct,13.593,correct,8.631,correct,13.593
+ZXing,qrcode-5,08.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,123.7,none,False,correct,13.274,correct,13.239,correct,11.945,correct,11.325,correct,7.219,correct,11.325
+ZXing,qrcode-5,09.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,117.9,none,False,correct,13.056,correct,11.693,correct,11.503,correct,15.695,correct,9.518,correct,15.695
+ZXing,qrcode-5,10.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,120.0,none,False,correct,12.043,correct,11.762,correct,14.576,correct,13.07,correct,7.353,correct,13.07
+ZXing,qrcode-5,11.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,118.7,none,False,correct,11.157,correct,15.576,correct,11.444,correct,12.404,correct,7.02,correct,12.404
+ZXing,qrcode-5,12.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,100.2,none,False,correct,13.092,correct,11.75,correct,11.514,correct,11.599,correct,11.312,correct,11.599
+ZXing,qrcode-5,13.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,119.2,none,False,correct,11.279,correct,11.177,correct,11.593,correct,11.688,correct,8.563,correct,11.688
+ZXing,qrcode-5,14.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,113.8,none,False,correct,12.75,correct,11.762,correct,11.821,correct,13.902,correct,11.465,correct,13.902
+ZXing,qrcode-5,15.png,zx:MECARD:N:Sean Owen;TEL:+12125658770;EMAIL:srowen@google.com;;,240,240,104.0,none,False,correct,11.644,correct,12.704,correct,13.814,correct,11.227,correct,7.167,correct,11.227
+ZXing,qrcode-5,16.png,"zx:THROUGH THE LOOKING-GLASS
+
+By Lewis Carroll
+
+
+CHAPTER I. Looking-Glass house
+
+One thing was certain, that the WHITE kitten had had nothing to do with
+it:--it was the black kitten's fault entirely. For the white kitten had
+been having its face washed by the old cat for the last quarter of
+an hour (and bearing it pretty well, considering); so you see that it
+COULDN'T have had any hand in the mischief.
+
+The way Dinah washed her children's faces was this: first she held the
+poor thing down by its ear with one paw, and then with the other paw she
+rubbed its face all over, the wrong way, beginning at the nose: and
+just now, as I said, she was hard at work on the white kitten, which was
+lying quite still and trying to purr--no doubt feeling that it was all
+meant for its good.
+
+But the black kitten had been finished with earlier in the afternoon,
+and so, while Alice was sitting curled up in a corner of the great
+arm-chair, half talking to herself and half asleep, the kitten had been
+having a grand game of romps with the ball of worsted Alice had been
+trying to wind up, and had been rolling it up and down till it had all
+come undone again; and there it was, spread over the hearth-rug, all
+knots and tangles, with the kitten running after its own tail in the
+middle.
+
+'Oh, you wicked little thing!' cried Alice, catching up the kitten, and
+giving it a little kiss to make it understand that it was in disgrace.
+'Really, Dinah ought to have taught you better manners! You OUGHT,
+Dinah, you know you ought!' she added, looking reproachfully at the old
+cat, and speaking in as cross a voice as she could manage--and then she
+scrambled back into the arm-chair, taking the kitten and the worsted
+with her, and began winding up the ball again. But she didn't get on
+very fast, as she was talking all the time, sometimes to the kitten, and
+sometimes to herself. Kitty sat very demurely on her knee, pretending to
+watch the progress of the winding, and now and then putting out one
+paw and gently touching the ball, as if it would be glad to help, if it
+might.
+
+'Do you know what to-morrow is, Kitty?' Alice began. 'You'd have guessed
+if you'd been up in the window with me--only Dinah was making you tidy,
+so you couldn't. I was watching the boys getting in sticks for the
+bonfire--and it wants plenty of sticks, Kitty! Only it got so cold, and
+it snowed so, they had to leave off. Never mind, Kitty, we'll go and
+see the bonfire to-morrow.' Here Alice wound two or three turns of the
+worsted round the kitten's neck, just to see how it would look: this led
+to a scramble, in which the ball rolled down upon the floor, and yards
+and yards of it got unwound again.
+
+'Do you know, I was so angry, Kitty,' Alice went on as soon as they were
+comfortably settled again, 'when I saw all the mischief you had been
+doing, I was very nearly opening the window, and putting you out into
+the snow! And you'd have deserved it, you little mischievous darling!
+Wha",177,177,128.6,none,True,miss,7.474,miss,8.464,miss,10.885,miss,8.874,correct,10.381,correct,17.759
+ZXing,qrcode-5,17.png,"zx:THROUGH THE LOOKING-GLASS
+
+By Lewis Carroll
+
+
+CHAPTER I. Looking-Glass house
+
+One thing was certain, that the WHITE kitten had had nothing to do with
+it:--it was the black kitten's fault entirely. For the white kitten had
+been having its face washed by the old cat for the last quarter of
+an hour (and bearing it pretty well, considering); so you see that it
+COULDN'T have had any hand in the mischief.
+
+The way Dinah washed her children's faces was this: first she held the
+poor thing down by its ear with one paw, and then with the other paw she
+rubbed its face all over, the wrong way, beginning at the nose: and
+just now, as I said, she was hard at work on the white kitten, which was
+lying quite still and trying to purr--no doubt feeling that it was all
+meant for its good.
+
+But the black kitten had been finished with earlier in the afternoon,
+and so, while Alice was sitting curled up in a corner of the great
+arm-chair, half talking to herself and half asleep, the kitten had been
+having a grand game of romps with the ball of worsted Alice had been
+trying to wind up, and had been rolling it up and down till it had all
+come undone again; and there it was, spread over the hearth-rug, all
+knots and tangles, with the kitten running after its own tail in the
+middle.
+
+'Oh, you wicked little thing!' cried Alice, catching up the kitten, and
+giving it a little kiss to make it understand that it was in disgrace.
+'Really, Dinah ought to have taught you better manners! You OUGHT,
+Dinah, you know you ought!' she added, looking reproachfully at the old
+cat, and speaking in as cross a voice as she could manage--and then she
+scrambled back into the arm-chair, taking the kitten and the worsted
+with her, and began winding up the ball again. But she didn't get on
+very fast, as she was talking all the time, sometimes to the kitten, and
+sometimes to herself. Kitty sat very demurely on her knee, pretending to
+watch the progress of the winding, and now and then putting out one
+paw and gently touching the ball, as if it would be glad to help, if it
+might.
+
+'Do you know what to-morrow is, Kitty?' Alice began. 'You'd have guessed
+if you'd been up in the window with me--only Dinah was making you tidy,
+so you couldn't. I was watching the boys getting in sticks for the
+bonfire--and it wants plenty of sticks, Kitty! Only it",177,177,128.0,none,True,miss,6.959,miss,8.761,miss,6.989,miss,7.142,correct,74.803,correct,90.485
+ZXing,qrcode-5,18.png,"zx:THROUGH THE LOOKING-GLASS
+
+By Lewis Carroll
+
+
+CHAPTER I. Looking-Glass house
+
+One thing was certain, that the WHITE kitten had had nothing to do with
+it:--it was the black kitten's fault entirely. For the white kitten had
+been having its face washed by the old cat for the last quarter of
+an hour (and bearing it pretty well, considering); so you see that it
+COULDN'T have had any hand in the mischief.
+
+The way Dinah washed her children's faces was this: first she held the
+poor thing down by its ear with one paw, and then with the other paw she
+rubbed its face all over, the wrong way, beginning at the nose: and
+just now, as I said, she was hard at work on the white kitten, which was
+lying quite still and trying to purr--no doubt feeling that it was all
+meant for its good.
+
+But the black kitten had been finished with earlier in the afternoon,
+and so, while Alice was sitting curled up in a corner of the great
+arm-chair, half talking to herself and half asleep, the kitten had been
+having a grand game of romps with the ball of worsted Alice had been
+trying to wind up, and had been rolling it up and down till it had all
+come undone again; and there it was, spread over the hearth-rug, all
+knots and tangles, with the kitten running after its own tail in the
+middle.
+
+'Oh, you wicked little thing!' cried Alice, catching up the kitten, and
+giving it a little kiss to make it understand that it was in disgrace.
+'Really, Dinah ought to have taught you better manners! You OUGHT,
+Dinah, you know you ought!' she added, looking reproachfully at the old
+cat, and speaking in as cross a voice as she could manage--and then she
+scrambled back into the arm-ch",177,177,126.3,none,True,miss,6.569,miss,8.142,miss,7.179,miss,7.854,correct,11.707,correct,17.975
+ZXing,qrcode-5,19.png,"zx:THROUGH THE LOOKING-GLASS
+
+By Lewis Carroll
+
+
+CHAPTER I. Looking-Glass house
+
+One thing was certain, that the WHITE kitten had had nothing to do with
+it:--it was the black kitten's fault entirely. For the white kitten had
+been having its face washed by the old cat for the last quarter of
+an hour (and bearing it pretty well, considering); so you see that it
+COULDN'T have had any hand in the mischief.
+
+The way Dinah washed her children's faces was this: first she held the
+poor thing down by its ear with one paw, and then with the other paw she
+rubbed its face all over, the wrong way, beginning at the nose: and
+just now, as I said, she was hard at work on the white kitten, which was
+lying quite still and trying to purr--no doubt feeling that it was all
+meant for its good.
+
+But the black kitten had been finished with earlier in the afternoon,
+and so, while Alice was sitting curled up in a corner of the great
+arm-chair, half talking to herself and half asleep, the kitten had been
+having a grand game of romps with the ball of worsted Alice had been
+trying to wind up, and had been rolling it up and down till it had all
+come undone again; and there it was, spread over the hearth-rug, all
+knots and tangles, with the kitten running after its own tail in the
+midd",177,177,127.8,none,True,miss,6.999,miss,6.446,miss,7.299,miss,9.462,correct,53.332,correct,65.961
+ZXing,qrcode-6,1.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,15.817,miss,13.162,correct,19.737,miss,14.243,correct,25.656,correct,50.314
+ZXing,qrcode-6,10.png,zx:1234567890,500,500,29.9,gamma_clahe,True,correct,15.99,miss,12.558,correct,18.446,miss,15.506,correct,65.04,correct,54.563
+ZXing,qrcode-6,11.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,28.309,miss,9.731,correct,16.84,miss,14.672,correct,22.568,correct,27.761
+ZXing,qrcode-6,12.png,zx:1234567890,500,500,30.0,gamma_clahe,True,miss,13.88,miss,8.074,miss,16.395,miss,10.754,correct,25.324,correct,49.848
+ZXing,qrcode-6,13.png,zx:1234567890,500,500,30.0,gamma_clahe,True,miss,35.953,miss,12.775,miss,18.479,miss,13.578,correct,19.826,correct,52.364
+ZXing,qrcode-6,14.png,zx:1234567890,500,500,30.0,gamma_clahe,True,miss,16.52,miss,8.644,miss,17.762,miss,13.587,correct,26.271,correct,26.258
+ZXing,qrcode-6,15.png,zx:TEST,774,1037,117.0,none,True,miss,102.931,miss,20.123,miss,106.73,miss,24.45,correct,26.393,correct,36.623
+ZXing,qrcode-6,2.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,23.308,miss,8.522,correct,20.615,miss,10.593,correct,20.158,correct,27.921
+ZXing,qrcode-6,3.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,26.659,miss,11.687,correct,16.645,miss,10.037,correct,62.278,miss,52.388
+ZXing,qrcode-6,4.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,15.563,miss,10.719,correct,19.21,miss,13.449,correct,17.358,correct,29.542
+ZXing,qrcode-6,5.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,15.782,miss,7.371,miss,18.395,miss,13.588,correct,21.65,correct,51.115
+ZXing,qrcode-6,6.png,zx:1234567890,500,500,33.8,gamma_clahe,False,correct,27.72,correct,11.172,correct,16.532,correct,15.914,correct,17.217,correct,15.914
+ZXing,qrcode-6,7.png,zx:1234567890,500,500,30.0,gamma_clahe,True,miss,22.514,miss,13.211,miss,17.149,miss,13.758,correct,19.806,correct,60.101
+ZXing,qrcode-6,8.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,15.981,miss,8.543,correct,19.29,miss,13.393,correct,63.726,correct,26.808
+ZXing,qrcode-6,9.png,zx:1234567890,500,500,30.0,gamma_clahe,True,correct,14.283,miss,10.852,miss,18.404,miss,16.324,correct,61.164,correct,32.003
+Screen,low,low_0001_20260826_211858.png,EVENT2026-0050,640,480,127.0,none,False,correct,27.761,correct,15.913,correct,21.823,correct,15.766,correct,24.799,correct,15.766
+Screen,low,low_0002_20260826_212209.png,EVENT2026-0102,640,480,129.5,none,False,correct,31.863,correct,14.498,correct,22.865,correct,15.579,correct,20.336,correct,15.579
+Screen,low,low_0003_20260826_213448.png,EVENT2026-0103,640,480,88.6,clahe,False,correct,28.784,correct,12.273,correct,30.072,correct,14.794,correct,25.35,correct,14.794
+Screen,low,low_0004_20260826_212219.png,EVENT2026-0104,640,480,118.9,none,False,correct,23.01,correct,13.033,correct,27.281,correct,13.158,correct,24.863,correct,13.158
+Screen,low,low_0005_20260826_213458.png,EVENT2026-0105,640,480,85.1,clahe,False,correct,27.541,correct,15.287,correct,25.218,correct,18.384,correct,19.098,correct,18.384
+Screen,low,low_0006_20260826_213503.png,EVENT2026-0106,640,480,88.4,clahe,False,correct,26.237,correct,15.247,correct,28.997,correct,15.313,correct,27.765,correct,15.313
+Screen,low,low_0007_20260826_213509.png,EVENT2026-0107,640,480,88.6,clahe,False,correct,26.386,correct,12.821,correct,29.69,correct,15.056,correct,24.766,correct,15.056
+Screen,low,low_0008_20260826_213514.png,EVENT2026-0108,640,480,91.8,clahe,False,correct,26.864,correct,14.495,correct,27.14,correct,17.569,correct,21.232,correct,17.569
+Screen,low,low_0009_20260826_213521.png,EVENT2026-0109,640,480,96.0,clahe,False,correct,24.417,correct,13.353,correct,28.565,correct,15.448,correct,27.438,correct,15.448
+Screen,low,low_0010_20260826_213526.png,EVENT2026-0110,640,480,101.0,none,False,correct,28.14,correct,13.044,correct,30.509,correct,14.749,correct,24.639,correct,14.749
+Screen,low,low_0011_20260826_213531.png,EVENT2026-0111,640,480,98.4,clahe,False,correct,29.876,correct,14.197,correct,27.965,correct,18.549,correct,21.443,correct,18.549
+Screen,low,low_0012_20260826_213537.png,EVENT2026-0112,640,480,96.3,clahe,False,correct,24.394,correct,15.581,correct,31.487,correct,20.411,correct,21.829,correct,20.411
+Screen,low,low_0013_20260826_213548.png,EVENT2026-0113,640,480,111.0,none,False,correct,27.049,correct,12.964,correct,27.058,correct,15.187,correct,24.871,correct,15.187
+Screen,low,low_0014_20260826_213554.png,EVENT2026-0114,640,480,92.8,clahe,False,correct,22.902,correct,21.507,correct,25.216,correct,16.441,correct,22.042,correct,16.441
+Screen,low,low_0015_20260826_213559.png,EVENT2026-0115,640,480,88.5,clahe,False,correct,22.103,correct,15.179,correct,23.604,correct,18.693,correct,19.76,correct,18.693
+Screen,low,low_0016_20260826_213604.png,EVENT2026-0116,640,480,101.2,none,False,correct,22.359,correct,13.69,correct,24.97,correct,13.514,correct,23.043,correct,13.514
+Screen,low,low_0017_20260826_213607.png,EVENT2026-0117,640,480,103.6,none,False,correct,25.704,correct,12.568,correct,23.256,correct,16.605,correct,18.562,correct,16.605
+Screen,low,low_0018_20260826_213612.png,EVENT2026-0118,640,480,103.6,none,False,correct,23.196,correct,12.769,correct,28.841,correct,13.729,correct,23.108,correct,13.729
+Screen,low,low_0019_20260826_213616.png,EVENT2026-0119,640,480,102.5,none,False,correct,24.696,correct,12.41,correct,25.623,correct,13.294,correct,23.443,correct,13.294
+Screen,low,low_0020_20260826_213620.png,EVENT2026-0120,640,480,85.8,clahe,False,correct,22.37,correct,13.956,correct,29.947,correct,14.833,correct,27.232,correct,14.833
+Screen,low,low_0021_20260826_213624.png,EVENT2026-0121,640,480,85.8,clahe,False,correct,25.041,correct,12.534,correct,26.164,correct,15.346,correct,24.692,correct,15.346
+Screen,low,low_0022_20260826_213627.png,EVENT2026-0122,640,480,101.9,none,False,correct,28.771,correct,15.392,correct,29.296,correct,15.85,correct,26.423,correct,15.85
+Screen,low,low_0023_20260826_213631.png,EVENT2026-0123,640,480,85.2,clahe,False,correct,24.412,correct,16.104,correct,29.213,correct,18.705,correct,26.132,correct,18.705
+Screen,low,low_0024_20260826_212938.png,EVENT2026-0124,640,480,89.7,clahe,False,correct,28.157,correct,19.959,correct,32.1,correct,22.31,correct,24.421,correct,22.31
+Screen,low,low_0025_20260826_212942.png,EVENT2026-0125,640,480,87.3,clahe,False,correct,27.649,correct,16.109,correct,32.981,correct,18.702,correct,31.029,correct,18.702
+Screen,low,low_0026_20260826_212947.png,EVENT2026-0126,640,480,88.5,clahe,False,correct,30.671,correct,20.877,correct,33.263,correct,23.368,correct,23.963,correct,23.368
+Screen,low,low_0027_20260826_212951.png,EVENT2026-0127,640,480,86.0,clahe,False,correct,31.726,correct,21.363,correct,34.285,correct,26.877,correct,30.527,correct,26.877
+Screen,low,low_0028_20260826_212955.png,EVENT2026-0128,640,480,83.2,clahe,False,correct,37.152,correct,21.667,correct,41.976,correct,24.197,correct,30.519,correct,24.197
+Screen,low,low_0029_20260826_213001.png,EVENT2026-0129,640,480,83.2,clahe,False,correct,33.909,correct,16.11,correct,35.418,correct,19.394,correct,30.695,correct,19.394
+Screen,low,low_0030_20260826_213005.png,EVENT2026-0130,640,480,99.1,clahe,False,correct,36.325,correct,17.972,correct,42.491,correct,23.353,correct,32.314,correct,23.353
+Screen,low,low_0031_20260826_213010.png,EVENT2026-0131,640,480,93.4,clahe,False,correct,30.911,correct,21.092,correct,33.588,correct,22.31,correct,25.41,correct,22.31
+Screen,low,low_0032_20260826_213702.png,EVENT2026-0132,640,480,84.7,clahe,False,miss,29.854,correct,20.759,correct,31.393,correct,21.13,correct,24.772,correct,21.13
+Screen,low,low_0033_20260826_213706.png,EVENT2026-0133,640,480,80.3,clahe,False,correct,36.451,correct,18.049,correct,40.172,correct,21.969,correct,32.737,correct,21.969
+Screen,low,low_0034_20260826_213709.png,EVENT2026-0134,640,480,84.3,clahe,False,correct,32.54,correct,18.465,correct,31.551,correct,23.888,correct,21.705,correct,23.888
+Screen,low,low_0035_20260826_213715.png,EVENT2026-0135,640,480,88.1,clahe,False,correct,36.487,correct,15.509,correct,31.435,correct,18.369,correct,30.851,correct,18.369
+Screen,low,low_0036_20260826_213719.png,EVENT2026-0136,640,480,87.4,clahe,False,correct,30.142,correct,17.134,correct,31.843,correct,18.388,correct,29.361,correct,18.388
+Screen,low,low_0037_20260826_213723.png,EVENT2026-0137,640,480,93.4,clahe,False,correct,35.986,correct,19.545,correct,33.037,correct,18.47,correct,33.882,correct,18.47
+Screen,low,low_0038_20260826_213728.png,EVENT2026-0138,640,480,96.1,clahe,False,correct,30.166,correct,18.351,correct,30.927,correct,22.331,correct,23.112,correct,22.331
+Screen,low,low_0039_20260826_213733.png,EVENT2026-0139,640,480,95.7,clahe,False,correct,34.649,correct,18.796,correct,36.047,correct,18.239,correct,24.402,correct,18.239
+Screen,low,low_0040_20260826_213739.png,EVENT2026-0140,640,480,104.8,none,False,correct,31.245,correct,15.65,correct,28.627,correct,20.115,correct,29.241,correct,20.115
+Screen,low,low_0041_20260826_213743.png,EVENT2026-0141,640,480,96.3,clahe,False,correct,27.792,correct,18.121,correct,33.46,correct,18.782,correct,23.734,correct,18.782
+Screen,low,low_0042_20260826_213747.png,EVENT2026-0142,640,480,94.9,clahe,False,correct,27.634,correct,19.306,correct,29.905,correct,20.969,correct,24.14,correct,20.969
+Screen,low,low_0043_20260826_213752.png,EVENT2026-0143,640,480,88.7,clahe,False,correct,30.092,correct,15.146,correct,31.447,correct,17.982,correct,24.9,correct,17.982
+Screen,low,low_0044_20260826_213758.png,EVENT2026-0144,640,480,98.2,clahe,False,correct,30.342,correct,16.705,correct,31.692,correct,19.92,correct,23.176,correct,19.92
+Screen,low,low_0045_20260826_213804.png,EVENT2026-0145,640,480,97.8,clahe,False,correct,27.901,correct,18.176,correct,30.309,correct,19.901,correct,25.971,correct,19.901
+Screen,low,low_0046_20260826_213811.png,EVENT2026-0146,640,480,103.0,none,False,correct,30.679,correct,22.317,correct,32.41,correct,19.08,correct,24.954,correct,19.08
+Screen,low,low_0047_20260826_213816.png,EVENT2026-0147,640,480,96.7,clahe,False,correct,29.847,correct,16.29,correct,29.254,correct,19.681,correct,25.219,correct,19.681
+Screen,low,low_0048_20260826_213821.png,EVENT2026-0148,640,480,98.5,clahe,False,correct,28.207,correct,19.268,correct,31.315,correct,20.738,correct,25.066,correct,20.738
+Screen,low,low_0049_20260826_213825.png,EVENT2026-0149,640,480,101.5,none,False,correct,25.468,correct,18.829,correct,26.107,correct,19.618,correct,25.036,correct,19.618
+Screen,low,low_0050_20260826_213832.png,EVENT2026-0150,640,480,98.1,clahe,False,correct,26.8,correct,16.901,correct,28.927,correct,19.592,correct,23.888,correct,19.592
+Screen,medium,medium_0001_20260826_215836.png,EVENT2026-0102,640,480,58.2,clahe,False,correct,26.732,correct,16.719,correct,23.559,correct,18.651,correct,22.246,correct,18.651
+Screen,medium,medium_0002_20260826_215841.png,EVENT2026-0103,640,480,71.2,clahe,False,correct,28.545,correct,13.041,correct,28.155,correct,17.874,correct,17.937,correct,17.874
+Screen,medium,medium_0003_20260826_215845.png,EVENT2026-0104,640,480,66.8,clahe,False,correct,24.651,correct,16.779,correct,28.699,correct,17.43,correct,26.024,correct,17.43
+Screen,medium,medium_0004_20260826_215849.png,EVENT2026-0105,640,480,96.7,clahe,False,correct,26.077,correct,13.683,correct,25.749,correct,19.92,correct,22.683,correct,19.92
+Screen,medium,medium_0005_20260826_215854.png,EVENT2026-0106,640,480,62.5,clahe,False,correct,23.045,correct,14.011,correct,29.568,correct,17.842,correct,22.31,correct,17.842
+Screen,medium,medium_0006_20260826_215857.png,EVENT2026-0107,640,480,74.9,clahe,False,correct,24.345,correct,17.934,correct,27.155,correct,18.184,correct,23.704,correct,18.184
+Screen,medium,medium_0007_20260826_215904.png,EVENT2026-0108,640,480,58.6,clahe,False,correct,23.192,correct,16.498,correct,25.233,correct,15.671,correct,27.991,correct,15.671
+Screen,medium,medium_0008_20260826_215909.png,EVENT2026-0109,640,480,58.0,clahe,False,correct,26.457,correct,15.248,correct,29.123,correct,15.616,correct,20.563,correct,15.616
+Screen,medium,medium_0009_20260826_215912.png,EVENT2026-0110,640,480,55.1,clahe,False,correct,27.375,correct,13.075,correct,25.859,correct,14.591,correct,19.278,correct,14.591
+Screen,medium,medium_0010_20260826_215916.png,EVENT2026-0111,640,480,57.4,clahe,False,correct,21.507,correct,15.749,correct,25.487,correct,16.17,correct,26.234,correct,16.17
+Screen,medium,medium_0011_20260826_215919.png,EVENT2026-0112,640,480,62.5,clahe,False,correct,24.703,correct,13.448,correct,27.622,correct,16.7,correct,22.246,correct,16.7
+Screen,medium,medium_0012_20260826_215923.png,EVENT2026-0113,640,480,61.9,clahe,False,correct,25.609,miss,8.308,correct,30.113,correct,18.407,correct,22.292,correct,18.407
+Screen,medium,medium_0013_20260826_215928.png,EVENT2026-0114,640,480,67.8,clahe,False,correct,28.282,correct,13.916,correct,30.061,correct,15.223,correct,22.985,correct,15.223
+Screen,medium,medium_0014_20260826_215933.png,EVENT2026-0115,640,480,65.0,clahe,False,correct,22.24,correct,15.641,correct,24.865,correct,18.393,correct,21.567,correct,18.393
+Screen,medium,medium_0015_20260826_215936.png,EVENT2026-0116,640,480,63.8,clahe,False,correct,24.751,correct,18.102,correct,24.165,correct,14.998,correct,24.567,correct,14.998
+Screen,medium,medium_0016_20260826_215939.png,EVENT2026-0117,640,480,64.3,clahe,False,correct,27.376,correct,13.493,correct,25.009,correct,16.444,correct,17.77,correct,16.444
+Screen,medium,medium_0017_20260826_215943.png,EVENT2026-0118,640,480,66.0,clahe,False,correct,23.402,correct,13.367,correct,24.874,correct,18.922,correct,19.725,correct,18.922
+Screen,medium,medium_0018_20260826_215946.png,EVENT2026-0119,640,480,74.0,clahe,False,correct,23.349,correct,15.708,correct,26.206,correct,21.49,correct,23.94,correct,21.49
+Screen,medium,medium_0019_20260826_215950.png,EVENT2026-0120,640,480,60.5,clahe,False,correct,21.049,correct,17.17,correct,23.474,correct,18.011,correct,20.413,correct,18.011
+Screen,medium,medium_0020_20260826_215954.png,EVENT2026-0121,640,480,63.2,clahe,False,correct,26.074,correct,12.686,correct,25.197,correct,17.344,correct,22.525,correct,17.344
+Screen,medium,medium_0021_20260826_215958.png,EVENT2026-0122,640,480,63.5,clahe,False,correct,29.331,correct,13.028,correct,27.81,correct,15.942,correct,20.298,correct,15.942
+Screen,medium,medium_0022_20260826_220001.png,EVENT2026-0123,640,480,59.6,clahe,False,correct,26.027,correct,17.581,correct,25.52,correct,18.995,correct,20.924,correct,18.995
+Screen,medium,medium_0023_20260826_220004.png,EVENT2026-0124,640,480,61.6,clahe,False,correct,23.203,correct,13.74,correct,26.533,correct,15.83,correct,20.351,correct,15.83
+Screen,medium,medium_0024_20260826_220008.png,EVENT2026-0125,640,480,62.9,clahe,False,correct,22.308,correct,14.245,correct,23.687,correct,15.63,correct,22.086,correct,15.63
+Screen,medium,medium_0025_20260826_220011.png,EVENT2026-0126,640,480,62.6,clahe,False,correct,21.959,correct,14.631,correct,25.158,correct,15.831,correct,28.495,correct,15.831
+Screen,medium,medium_0026_20260826_220015.png,EVENT2026-0127,640,480,64.7,clahe,False,correct,27.466,correct,13.578,correct,26.092,correct,16.653,correct,30.078,correct,16.653
+Screen,medium,medium_0027_20260826_220018.png,EVENT2026-0128,640,480,66.6,clahe,False,correct,23.584,correct,18.061,correct,26.444,correct,15.034,correct,25.714,correct,15.034
+Screen,medium,medium_0028_20260826_220021.png,EVENT2026-0129,640,480,60.7,clahe,False,correct,34.421,correct,15.05,correct,24.687,correct,14.815,correct,25.644,correct,14.815
+Screen,medium,medium_0029_20260826_220025.png,EVENT2026-0130,640,480,61.9,clahe,False,correct,31.419,correct,14.934,correct,23.974,correct,16.661,correct,21.283,correct,16.661
+Screen,medium,medium_0030_20260826_220028.png,EVENT2026-0131,640,480,71.8,clahe,False,correct,25.624,correct,13.252,correct,26.485,correct,15.467,correct,24.826,correct,15.467
+Screen,medium,medium_0031_20260826_220032.png,EVENT2026-0132,640,480,61.5,clahe,False,correct,31.443,correct,12.744,correct,27.616,correct,15.863,correct,23.035,correct,15.863
+Screen,medium,medium_0032_20260826_220035.png,EVENT2026-0133,640,480,74.8,clahe,False,correct,23.949,correct,13.745,correct,23.774,correct,17.938,correct,19.146,correct,17.938
+Screen,medium,medium_0033_20260826_220039.png,EVENT2026-0134,640,480,66.4,clahe,False,correct,22.604,correct,14.848,correct,23.528,correct,18.276,correct,19.153,correct,18.276
+Screen,medium,medium_0034_20260826_220043.png,EVENT2026-0135,640,480,70.5,clahe,False,correct,24.063,correct,17.611,correct,27.017,correct,15.493,correct,21.418,correct,15.493
+Screen,medium,medium_0035_20260826_220047.png,EVENT2026-0136,640,480,62.4,clahe,False,correct,24.614,miss,14.611,correct,24.869,correct,16.057,correct,43.535,correct,16.057
+Screen,medium,medium_0036_20260826_220050.png,EVENT2026-0137,640,480,67.2,clahe,False,correct,28.877,correct,12.128,correct,27.195,correct,15.05,correct,19.529,correct,15.05
+Screen,medium,medium_0037_20260826_220054.png,EVENT2026-0138,620,409,76.7,clahe,False,correct,20.64,correct,17.065,correct,25.109,correct,18.87,correct,26.242,correct,18.87
+Screen,medium,medium_0038_20260826_220057.png,EVENT2026-0139,640,399,77.4,clahe,False,correct,22.592,correct,16.184,correct,24.49,correct,17.016,correct,26.42,correct,17.016
+Screen,medium,medium_0039_20260826_220101.png,EVENT2026-0140,640,480,66.3,clahe,False,correct,23.858,miss,12.682,correct,26.731,correct,17.236,correct,25.592,correct,17.236
+Screen,medium,medium_0040_20260826_220104.png,EVENT2026-0141,640,480,64.6,clahe,False,correct,22.876,correct,12.902,correct,26.565,correct,17.925,correct,19.462,correct,17.925
+Screen,medium,medium_0041_20260826_220107.png,EVENT2026-0142,640,480,62.0,clahe,False,correct,23.664,correct,12.844,correct,25.612,correct,17.928,correct,17.951,correct,17.928
+Screen,medium,medium_0042_20260826_220111.png,EVENT2026-0143,640,480,63.7,clahe,False,correct,27.532,correct,15.424,correct,25.263,correct,18.598,correct,19.466,correct,18.598
+Screen,medium,medium_0043_20260826_220117.png,EVENT2026-0144,640,480,61.5,clahe,False,correct,29.554,correct,15.889,correct,29.529,correct,15.112,correct,18.273,correct,15.112
+Screen,medium,medium_0044_20260826_220120.png,EVENT2026-0145,640,480,65.0,clahe,False,correct,25.772,correct,12.996,correct,23.878,correct,19.435,correct,19.687,correct,19.435
+Screen,medium,medium_0045_20260826_220124.png,EVENT2026-0146,640,480,64.9,clahe,False,correct,29.784,correct,13.364,correct,25.423,correct,16.684,correct,23.073,correct,16.684
+Screen,medium,medium_0046_20260826_220127.png,EVENT2026-0147,640,480,65.6,clahe,False,correct,30.528,correct,14.835,correct,24.734,correct,16.916,correct,18.163,correct,16.916
+Screen,medium,medium_0047_20260826_220131.png,EVENT2026-0148,640,480,66.1,clahe,False,correct,30.175,correct,13.094,correct,26.768,correct,15.081,correct,18.528,correct,15.081
+Screen,medium,medium_0048_20260826_220134.png,EVENT2026-0149,640,480,68.9,clahe,False,correct,25.488,correct,13.108,correct,24.536,correct,16.399,correct,23.472,correct,16.399
+Screen,medium,medium_0049_20260826_220137.png,EVENT2026-0150,640,480,64.3,clahe,False,correct,28.129,correct,14.171,correct,29.517,correct,17.444,correct,21.066,correct,17.444
+Screen,medium,medium_0050_20260826_220141.png,EVENT2026-0001,640,480,67.5,clahe,False,correct,30.811,correct,13.015,correct,27.133,correct,14.754,correct,24.66,correct,14.754
+Screen,high,high_0001_20260826_220454.png,EVENT2026-0101,640,480,103.0,none,False,correct,22.766,correct,14.237,correct,24.215,correct,17.106,correct,17.742,correct,17.106
+Screen,high,high_0002_20260826_220501.png,EVENT2026-0103,640,480,55.0,clahe,False,correct,22.41,correct,13.288,correct,27.414,correct,19.455,correct,17.843,correct,19.455
+Screen,high,high_0003_20260826_220505.png,EVENT2026-0104,640,480,57.1,clahe,False,correct,24.56,correct,13.377,correct,27.521,correct,15.252,correct,22.911,correct,15.252
+Screen,high,high_0004_20260826_220509.png,EVENT2026-0105,640,480,56.8,clahe,False,correct,29.962,correct,17.828,correct,24.461,correct,17.886,correct,22.836,correct,17.886
+Screen,high,high_0005_20260826_220512.png,EVENT2026-0106,640,480,56.4,clahe,False,correct,26.221,correct,14.368,correct,24.998,correct,15.388,correct,24.966,correct,15.388
+Screen,high,high_0006_20260826_220516.png,EVENT2026-0107,640,480,57.2,clahe,False,correct,47.361,correct,14.72,correct,29.208,correct,16.421,correct,21.262,correct,16.421
+Screen,high,high_0007_20260826_220519.png,EVENT2026-0108,640,480,53.8,clahe,False,correct,31.613,correct,17.957,correct,25.625,correct,14.199,correct,18.949,correct,14.199
+Screen,high,high_0008_20260826_220523.png,EVENT2026-0109,640,480,52.6,clahe,False,correct,24.842,correct,13.416,correct,24.246,correct,18.001,correct,17.201,correct,18.001
+Screen,high,high_0009_20260826_220528.png,EVENT2026-0110,640,480,54.7,clahe,False,correct,33.013,correct,16.4,correct,31.666,correct,15.349,correct,23.821,correct,15.349
+Screen,high,high_0010_20260826_220531.png,EVENT2026-0111,640,480,55.6,clahe,False,correct,21.376,correct,12.535,correct,37.739,correct,17.478,correct,16.576,correct,17.478
+Screen,high,high_0011_20260826_220535.png,EVENT2026-0112,640,480,53.2,clahe,False,correct,32.076,correct,13.019,correct,26.868,correct,14.881,correct,23.776,correct,14.881
+Screen,high,high_0012_20260826_220539.png,EVENT2026-0113,640,480,53.1,clahe,False,correct,25.701,correct,13.04,correct,26.893,correct,16.031,correct,20.344,correct,16.031
+Screen,high,high_0013_20260826_220544.png,EVENT2026-0114,640,480,60.5,clahe,False,correct,29.133,correct,14.916,correct,26.039,correct,15.918,correct,21.963,correct,15.918
+Screen,high,high_0014_20260826_220548.png,EVENT2026-0115,640,480,62.7,clahe,False,correct,26.134,correct,13.183,correct,29.105,correct,24.077,correct,17.02,correct,24.077
+Screen,high,high_0015_20260826_220552.png,EVENT2026-0116,640,480,60.9,clahe,False,correct,27.013,correct,13.184,correct,27.829,correct,16.549,correct,25.915,correct,16.549
+Screen,high,high_0016_20260826_220556.png,EVENT2026-0117,640,480,57.6,clahe,False,correct,27.475,correct,14.291,correct,28.665,correct,17.682,correct,23.327,correct,17.682
+Screen,high,high_0017_20260826_220600.png,EVENT2026-0118,640,480,64.5,clahe,False,correct,31.246,correct,21.738,correct,35.933,correct,20.733,correct,21.507,correct,20.733
+Screen,high,high_0018_20260826_220604.png,EVENT2026-0119,640,480,55.1,clahe,False,correct,26.729,correct,17.361,correct,26.202,correct,21.163,correct,18.759,correct,21.163
+Screen,high,high_0019_20260826_220607.png,EVENT2026-0120,640,480,59.3,clahe,False,correct,27.453,correct,17.726,correct,25.441,correct,17.601,correct,22.198,correct,17.601
+Screen,high,high_0020_20260826_220611.png,EVENT2026-0121,640,480,55.0,clahe,False,correct,23.092,correct,16.033,correct,26.359,correct,17.803,correct,25.001,correct,17.803
+Screen,high,high_0021_20260826_220615.png,EVENT2026-0122,640,480,54.7,clahe,False,correct,23.28,correct,18.601,correct,26.014,correct,17.298,correct,23.2,correct,17.298
+Screen,high,high_0022_20260826_220621.png,EVENT2026-0123,640,480,66.0,clahe,False,correct,29.002,correct,17.402,correct,32.16,correct,17.689,correct,18.347,correct,17.689
+Screen,high,high_0023_20260826_220626.png,EVENT2026-0124,640,480,64.9,clahe,False,correct,24.147,correct,14.667,correct,30.204,correct,19.488,correct,17.697,correct,19.488
+Screen,high,high_0024_20260826_220630.png,EVENT2026-0125,640,480,68.7,clahe,False,correct,25.107,correct,14.979,correct,27.076,correct,20.261,correct,19.417,correct,20.261
+Screen,high,high_0025_20260826_220635.png,EVENT2026-0126,640,480,78.5,clahe,False,correct,27.327,correct,19.831,correct,28.316,correct,17.843,correct,23.48,correct,17.843
+Screen,high,high_0026_20260826_220638.png,EVENT2026-0127,640,480,78.1,clahe,False,correct,25.007,correct,16.429,correct,25.691,correct,19.491,correct,20.161,correct,19.491
+Screen,high,high_0027_20260826_220642.png,EVENT2026-0128,640,480,79.0,clahe,False,correct,29.882,correct,12.917,correct,26.531,correct,16.862,correct,27.582,correct,16.862
+Screen,high,high_0028_20260826_220645.png,EVENT2026-0129,640,480,76.2,clahe,False,correct,30.607,correct,17.831,correct,25.937,correct,19.176,correct,20.304,correct,19.176
+Screen,high,high_0029_20260826_220649.png,EVENT2026-0130,640,480,70.5,clahe,False,correct,24.397,correct,15.277,correct,24.791,correct,20.347,correct,23.807,correct,20.347
+Screen,high,high_0030_20260826_220652.png,EVENT2026-0131,640,480,75.8,clahe,False,correct,30.832,correct,16.658,correct,27.558,correct,19.218,correct,18.003,correct,19.218
+Screen,high,high_0031_20260826_220656.png,EVENT2026-0132,640,480,72.7,clahe,False,correct,27.652,correct,14.42,correct,27.669,correct,16.425,correct,22.314,correct,16.425
+Screen,high,high_0032_20260826_220659.png,EVENT2026-0133,640,480,78.4,clahe,False,correct,24.419,correct,13.496,correct,30.721,correct,16.272,correct,23.325,correct,16.272
+Screen,high,high_0033_20260826_220703.png,EVENT2026-0134,640,480,76.4,clahe,False,correct,27.893,correct,15.871,correct,29.2,correct,18.676,correct,19.484,correct,18.676
+Screen,high,high_0034_20260826_220706.png,EVENT2026-0135,640,480,74.5,clahe,False,correct,26.671,correct,16.397,correct,29.604,correct,15.3,correct,23.619,correct,15.3
+Screen,high,high_0035_20260826_220709.png,EVENT2026-0136,640,480,72.1,clahe,False,correct,28.637,correct,14.726,correct,28.905,correct,14.842,correct,23.836,correct,14.842
+Screen,high,high_0036_20260826_220713.png,EVENT2026-0137,640,480,73.7,clahe,False,correct,26.108,correct,15.821,correct,24.934,correct,16.888,correct,22.318,correct,16.888
+Screen,high,high_0037_20260826_220717.png,EVENT2026-0138,640,480,75.1,clahe,False,correct,29.974,correct,13.387,correct,27.812,correct,20.489,correct,24.524,correct,20.489
+Screen,high,high_0038_20260826_220720.png,EVENT2026-0139,640,480,76.2,clahe,False,correct,23.361,correct,14.213,correct,28.892,correct,16.701,correct,19.146,correct,16.701
+Screen,high,high_0039_20260826_220724.png,EVENT2026-0140,640,480,77.9,clahe,False,correct,32.038,correct,13.133,correct,29.865,correct,15.998,correct,23.422,correct,15.998
+Screen,high,high_0040_20260826_220728.png,EVENT2026-0141,640,480,76.5,clahe,False,correct,25.581,correct,13.683,correct,27.766,correct,15.661,correct,25.849,correct,15.661
+Screen,high,high_0041_20260826_220732.png,EVENT2026-0142,640,480,74.9,clahe,False,correct,25.267,correct,14.149,correct,28.468,correct,16.327,correct,25.343,correct,16.327
+Screen,high,high_0042_20260826_220736.png,EVENT2026-0143,640,480,70.0,clahe,False,correct,24.715,correct,16.682,correct,25.741,correct,17.006,correct,21.875,correct,17.006
+Screen,high,high_0043_20260826_220740.png,EVENT2026-0144,640,480,73.9,clahe,False,miss,8.799,correct,13.088,miss,12.514,correct,16.399,correct,25.16,correct,16.399
+Screen,high,high_0044_20260826_220744.png,EVENT2026-0145,640,480,71.6,clahe,False,correct,23.363,correct,15.701,correct,25.322,correct,16.927,correct,22.22,correct,16.927
+Screen,high,high_0045_20260826_220747.png,EVENT2026-0146,640,480,70.1,clahe,False,correct,22.359,correct,14.212,correct,26.78,correct,18.821,correct,25.235,correct,18.821
+Screen,high,high_0046_20260826_220751.png,EVENT2026-0147,640,480,70.2,clahe,False,correct,25.768,correct,13.336,correct,29.746,correct,19.538,correct,22.698,correct,19.538
+Screen,high,high_0047_20260826_220755.png,EVENT2026-0148,640,480,69.0,clahe,False,correct,23.895,correct,14.324,correct,27.728,correct,18.201,correct,18.476,correct,18.201
+Screen,high,high_0048_20260826_220759.png,EVENT2026-0149,640,480,75.1,clahe,False,correct,27.348,correct,12.843,correct,25.033,correct,19.247,correct,18.64,correct,19.247
+Screen,high,high_0049_20260826_220802.png,EVENT2026-0150,640,480,68.7,clahe,False,correct,29.571,correct,13.219,correct,26.936,correct,15.852,correct,18.49,correct,15.852
+Screen,high,high_0050_20260826_220806.png,EVENT2026-0001,640,480,64.6,clahe,False,correct,26.792,correct,13.082,correct,25.233,correct,18.396,correct,20.653,correct,18.396
+Printed,low,low_0001_20261012_230344.png,EVENT2026-0107,640,480,117.0,none,False,correct,27.809,correct,13.177,correct,24.996,correct,14.92,correct,19.115,correct,14.92
+Printed,low,low_0002_20261012_230357.png,EVENT2026-0106,640,480,110.0,none,False,correct,26.846,correct,12.456,correct,25.556,correct,14.251,correct,19.314,correct,14.251
+Printed,low,low_0003_20261012_230409.png,EVENT2026-0103,640,480,113.3,none,False,correct,22.102,correct,14.802,correct,25.633,correct,19.514,correct,18.926,correct,19.514
+Printed,low,low_0004_20261012_230424.png,EVENT2026-0104,640,480,114.7,none,False,correct,27.997,correct,16.026,correct,27.394,correct,13.679,correct,17.167,correct,13.679
+Printed,low,low_0005_20261012_230432.png,EVENT2026-0102,640,480,114.1,none,False,correct,25.495,correct,13.753,correct,22.162,correct,15.831,correct,17.323,correct,15.831
+Printed,low,low_0006_20261012_230442.png,EVENT2026-0141,640,480,108.8,none,False,correct,25.485,correct,12.676,correct,23.71,correct,13.728,correct,19.343,correct,13.728
+Printed,low,low_0007_20261012_230451.png,EVENT2026-0142,640,480,115.2,none,False,correct,21.85,correct,14.892,correct,23.434,correct,17.1,correct,17.391,correct,17.1
+Printed,low,low_0008_20261012_230501.png,EVENT2026-0139,640,480,110.5,none,False,correct,28.833,correct,18.55,correct,24.785,correct,14.623,correct,19.466,correct,14.623
+Printed,low,low_0009_20261012_230510.png,EVENT2026-0135,640,480,112.4,none,False,correct,23.639,correct,12.662,correct,26.574,correct,13.816,correct,18.844,correct,13.816
+Printed,low,low_0010_20261012_230533.png,EVENT2026-0136,640,480,119.2,none,False,correct,22.553,correct,15.481,correct,24.896,correct,18.514,correct,16.195,correct,18.514
+Printed,low,low_0011_20261012_230544.png,EVENT2026-0132,640,480,105.0,none,False,correct,25.758,correct,15.761,correct,23.593,correct,17.867,correct,17.298,correct,17.867
+Printed,low,low_0012_20261012_230556.png,EVENT2026-0140,640,480,116.5,none,False,correct,25.203,correct,18.83,correct,24.295,correct,13.418,correct,22.745,correct,13.418
+Printed,low,low_0013_20261012_230613.png,EVENT2026-0137,640,480,114.6,none,False,correct,28.423,correct,15.308,correct,27.319,correct,16.498,correct,22.249,correct,16.498
+Printed,low,low_0014_20261012_230627.png,EVENT2026-0138,640,480,108.8,none,False,correct,26.431,correct,14.636,correct,27.057,correct,14.248,correct,24.986,correct,14.248
+Printed,low,low_0015_20261012_230641.png,EVENT2026-0143,640,480,108.8,none,False,correct,26.878,correct,13.376,correct,28.724,correct,14.325,correct,19.619,correct,14.325
+Printed,low,low_0016_20261012_230657.png,EVENT2026-0148,640,480,112.7,none,False,correct,27.797,correct,13.765,correct,29.063,correct,16.629,correct,21.102,correct,16.629
+Printed,low,low_0017_20261012_230707.png,EVENT2026-0147,640,480,113.6,none,False,correct,27.791,correct,14.468,correct,25.993,correct,15.942,correct,22.101,correct,15.942
+Printed,low,low_0018_20261012_230718.png,EVENT2026-0146,640,480,118.8,none,False,correct,29.864,correct,12.854,correct,22.593,correct,18.082,correct,16.457,correct,18.082
+Printed,low,low_0019_20261012_230733.png,EVENT2026-0149,640,480,113.6,none,False,correct,23.603,correct,13.239,correct,25.76,correct,14.211,correct,25.402,correct,14.211
+Printed,low,low_0020_20261012_230744.png,EVENT2026-0150,640,480,111.0,none,False,correct,31.586,correct,17.103,correct,20.427,correct,14.429,correct,20.584,correct,14.429
+Printed,low,low_0021_20261012_230758.png,EVENT2026-0101,640,480,113.4,none,False,correct,25.354,correct,17.06,correct,30.292,correct,31.778,correct,41.35,correct,31.778
+Printed,low,low_0022_20261012_230811.png,EVENT2026-0145,640,480,111.2,none,False,correct,27.907,correct,18.553,correct,32.159,correct,20.017,correct,21.268,correct,20.017
+Printed,low,low_0023_20261012_230820.png,EVENT2026-0144,640,480,121.7,none,False,correct,25.577,correct,13.817,correct,23.061,correct,13.379,correct,19.369,correct,13.379
+Printed,low,low_0024_20261012_230834.png,EVENT2026-0134,640,480,117.7,none,False,correct,23.277,correct,15.471,correct,20.49,correct,18.099,correct,18.393,correct,18.099
+Printed,low,low_0025_20261012_230858.png,EVENT2026-0131,640,480,111.7,none,False,correct,29.819,correct,14.841,correct,27.165,correct,14.462,correct,22.457,correct,14.462
+Printed,low,low_0026_20261012_230926.png,EVENT2026-0133,640,480,111.6,none,False,correct,30.76,correct,15.896,correct,22.398,correct,13.942,correct,22.2,correct,13.942
+Printed,low,low_0027_20261012_230940.png,EVENT2026-0129,640,480,119.7,none,False,correct,28.204,correct,16.552,correct,26.686,correct,17.8,correct,20.625,correct,17.8
+Printed,low,low_0028_20261012_230951.png,EVENT2026-0130,640,480,110.3,none,False,correct,21.66,correct,13.027,correct,23.367,correct,15.929,correct,17.268,correct,15.929
+Printed,low,low_0029_20261012_231009.png,EVENT2026-0128,640,480,115.7,none,False,correct,27.938,correct,14.734,correct,27.411,correct,15.866,correct,25.688,correct,15.866
+Printed,low,low_0030_20261012_231023.png,EVENT2026-0127,640,480,117.2,none,False,correct,26.92,correct,13.067,correct,26.247,correct,13.553,correct,20.467,correct,13.553
+Printed,low,low_0031_20261012_231036.png,EVENT2026-0125,640,480,121.6,none,False,correct,24.304,correct,12.819,correct,24.125,correct,15.239,correct,17.825,correct,15.239
+Printed,low,low_0032_20261012_231057.png,EVENT2026-0126,640,480,115.4,none,False,correct,20.623,correct,19.197,correct,22.454,correct,17.923,correct,16.278,correct,17.923
+Printed,low,low_0033_20261012_231125.png,EVENT2026-0124,640,480,116.4,none,False,correct,23.605,correct,13.157,correct,24.828,correct,15.104,correct,17.144,correct,15.104
+Printed,low,low_0034_20261012_231141.png,EVENT2026-0120,640,480,121.0,none,False,correct,21.996,correct,17.145,correct,24.972,correct,15.068,correct,17.191,correct,15.068
+Printed,low,low_0035_20261012_231152.png,EVENT2026-0123,640,480,137.1,none,False,correct,23.119,correct,17.991,correct,24.807,correct,16.507,correct,23.766,correct,16.507
+Printed,low,low_0036_20261012_231204.png,EVENT2026-0115,640,480,117.5,none,False,correct,24.611,correct,17.569,correct,26.42,correct,13.316,correct,17.478,correct,13.316
+Printed,low,low_0037_20261012_231232.png,EVENT2026-0117,640,480,120.7,none,False,correct,24.398,correct,13.51,correct,22.628,correct,18.236,correct,17.871,correct,18.236
+Printed,low,low_0038_20261012_231249.png,EVENT2026-0119,640,480,123.7,none,False,correct,25.737,correct,14.666,correct,23.317,correct,13.881,correct,20.67,correct,13.881
+Printed,low,low_0039_20261012_231301.png,EVENT2026-0121,640,480,114.5,none,False,correct,28.112,correct,14.466,correct,25.227,correct,13.943,correct,23.01,correct,13.943
+Printed,low,low_0040_20261012_231313.png,EVENT2026-0122,640,480,134.3,none,False,correct,24.459,correct,14.201,correct,24.993,correct,15.634,correct,23.542,correct,15.634
+Printed,low,low_0041_20261012_231325.png,EVENT2026-0118,640,480,135.7,none,False,correct,24.439,correct,12.954,correct,24.095,correct,15.582,correct,19.564,correct,15.582
+Printed,low,low_0042_20261012_231336.png,EVENT2026-0109,640,480,138.5,none,False,correct,25.258,correct,15.097,correct,23.109,correct,14.534,correct,19.886,correct,14.534
+Printed,low,low_0043_20261012_231423.png,EVENT2026-0105,640,480,112.4,none,False,correct,24.467,correct,12.524,correct,27.351,correct,14.569,correct,18.233,correct,14.569
+Printed,low,low_0044_20261012_231435.png,EVENT2026-0110,640,480,117.7,none,False,correct,30.448,correct,16.631,correct,21.835,correct,15.968,correct,17.301,correct,15.968
+Printed,low,low_0045_20261012_231514.png,EVENT2026-0113,640,480,123.8,none,False,correct,25.893,correct,12.528,correct,25.78,correct,14.212,correct,17.783,correct,14.212
+Printed,low,low_0046_20261012_231532.png,EVENT2026-0111,640,480,136.7,none,False,correct,23.242,correct,11.87,correct,23.998,correct,13.684,correct,15.235,correct,13.684
+Printed,low,low_0047_20261012_231550.png,EVENT2026-0108,640,480,124.6,none,False,correct,106.668,correct,40.137,correct,48.782,correct,37.951,correct,33.909,correct,37.951
+Printed,low,low_0048_20261012_231604.png,EVENT2026-0114,640,480,139.6,none,False,correct,25.824,correct,14.161,correct,24.872,correct,14.608,correct,20.292,correct,14.608
+Printed,low,low_0049_20261012_231616.png,EVENT2026-0112,640,480,117.0,none,False,correct,30.703,correct,14.61,correct,23.189,correct,17.039,correct,17.629,correct,17.039
+Printed,low,low_0050_20261012_231639.png,EVENT2026-0116,640,480,116.4,none,False,correct,23.521,correct,13.383,correct,22.434,correct,14.93,correct,16.462,correct,14.93
+Printed,medium,medium_0001_20261012_233039.png,EVENT2026-0116,640,480,133.3,none,False,correct,25.821,correct,13.37,correct,21.882,correct,20.022,correct,18.015,correct,20.022
+Printed,medium,medium_0002_20261012_233055.png,EVENT2026-0112,640,480,130.6,none,False,correct,26.217,correct,12.509,correct,24.013,correct,14.62,correct,19.435,correct,14.62
+Printed,medium,medium_0003_20261012_233116.png,EVENT2026-0114,640,480,131.8,none,False,correct,25.51,correct,14.077,correct,22.68,correct,14.221,correct,22.863,correct,14.221
+Printed,medium,medium_0004_20261012_233146.png,EVENT2026-0108,640,480,138.3,none,False,correct,23.042,correct,14.559,correct,21.918,correct,13.71,correct,19.225,correct,13.71
+Printed,medium,medium_0005_20261012_233208.png,EVENT2026-0111,640,480,136.0,none,False,correct,23.543,correct,16.852,correct,25.477,correct,15.528,correct,24.763,correct,15.528
+Printed,medium,medium_0006_20261012_233227.png,EVENT2026-0113,640,480,136.2,none,False,correct,26.408,correct,16.546,correct,23.573,correct,15.774,correct,24.965,correct,15.774
+Printed,medium,medium_0007_20261012_233310.png,EVENT2026-0110,640,480,132.9,none,False,correct,27.882,correct,14.893,correct,26.251,correct,15.937,correct,20.189,correct,15.937
+Printed,medium,medium_0008_20261012_233321.png,EVENT2026-0105,640,480,140.7,none,False,correct,25.321,correct,13.986,correct,25.533,correct,14.82,correct,21.73,correct,14.82
+Printed,medium,medium_0009_20261012_233341.png,EVENT2026-0109,640,480,136.7,none,False,correct,23.25,correct,12.431,correct,25.662,correct,13.113,correct,20.33,correct,13.113
+Printed,medium,medium_0010_20261012_233354.png,EVENT2026-0118,640,480,133.4,none,False,correct,28.196,correct,13.209,correct,21.537,correct,16.572,correct,16.324,correct,16.572
+Printed,medium,medium_0011_20261012_233412.png,EVENT2026-0122,640,480,144.0,none,False,correct,23.583,correct,13.071,correct,26.554,correct,17.093,correct,19.497,correct,17.093
+Printed,medium,medium_0012_20261012_233434.png,EVENT2026-0121,640,480,140.1,none,False,correct,25.95,correct,15.233,correct,28.249,correct,14.306,correct,23.533,correct,14.306
+Printed,medium,medium_0013_20261012_233445.png,EVENT2026-0119,640,480,140.0,none,False,correct,25.743,correct,14.205,correct,24.657,correct,14.624,correct,21.141,correct,14.624
+Printed,medium,medium_0014_20261012_233458.png,EVENT2026-0117,640,480,140.6,none,False,correct,27.572,correct,15.645,correct,28.721,correct,14.192,correct,25.0,correct,14.192
+Printed,medium,medium_0015_20261012_233510.png,EVENT2026-0115,640,480,142.1,none,False,correct,24.425,correct,15.402,correct,22.187,correct,13.689,correct,22.699,correct,13.689
+Printed,medium,medium_0016_20261012_233522.png,EVENT2026-0123,640,480,140.3,none,False,correct,25.029,correct,16.394,correct,21.333,correct,15.345,correct,22.49,correct,15.345
+Printed,medium,medium_0017_20261012_233535.png,EVENT2026-0120,640,480,145.8,none,False,correct,29.61,correct,12.948,correct,26.469,correct,17.395,correct,20.013,correct,17.395
+Printed,medium,medium_0018_20261012_233550.png,EVENT2026-0124,640,480,135.8,none,False,correct,27.641,correct,13.298,correct,25.798,correct,13.641,correct,23.268,correct,13.641
+Printed,medium,medium_0019_20261012_233603.png,EVENT2026-0126,640,480,142.3,none,False,correct,32.159,correct,17.364,correct,23.836,correct,13.854,correct,23.121,correct,13.854
+Printed,medium,medium_0020_20261012_233613.png,EVENT2026-0125,640,480,136.4,none,False,correct,27.225,correct,13.765,correct,20.626,correct,15.177,correct,20.691,correct,15.177
+Printed,medium,medium_0021_20261012_233633.png,EVENT2026-0127,640,480,138.6,none,False,correct,23.099,correct,19.176,correct,24.548,correct,17.359,correct,18.767,correct,17.359
+Printed,medium,medium_0022_20261012_233643.png,EVENT2026-0128,640,480,133.4,none,False,correct,25.64,correct,13.304,correct,23.189,correct,16.883,correct,18.258,correct,16.883
+Printed,medium,medium_0023_20261012_233658.png,EVENT2026-0130,640,480,140.7,none,False,correct,22.332,correct,14.527,correct,27.704,correct,15.596,correct,16.475,correct,15.596
+Printed,medium,medium_0024_20261012_233707.png,EVENT2026-0129,640,480,140.9,none,False,correct,25.143,correct,13.225,correct,27.008,correct,13.189,correct,20.908,correct,13.189
+Printed,medium,medium_0025_20261012_233724.png,EVENT2026-0133,640,480,136.5,none,False,correct,29.424,correct,14.074,correct,28.025,correct,14.793,correct,27.879,correct,14.793
+Printed,medium,medium_0026_20261012_233736.png,EVENT2026-0131,640,480,142.9,none,False,correct,23.992,correct,14.457,correct,22.637,correct,15.757,correct,18.67,correct,15.757
+Printed,medium,medium_0027_20261012_233749.png,EVENT2026-0134,640,480,139.6,none,False,correct,24.453,correct,14.672,correct,27.993,correct,14.274,correct,21.778,correct,14.274
+Printed,medium,medium_0028_20261012_233803.png,EVENT2026-0144,640,480,140.7,none,False,correct,23.492,correct,15.201,correct,26.044,correct,15.535,correct,20.69,correct,15.535
+Printed,medium,medium_0030_20261012_233822.png,EVENT2026-0145,640,480,136.6,none,False,correct,31.207,correct,16.537,correct,25.424,correct,12.792,correct,21.383,correct,12.792
+Printed,medium,medium_0031_20261012_233837.png,EVENT2026-0101,640,480,145.7,none,False,correct,31.066,correct,13.79,correct,26.783,correct,14.919,correct,23.234,correct,14.919
+Printed,medium,medium_0032_20261012_233847.png,EVENT2026-0150,640,480,144.9,none,False,correct,35.605,correct,16.032,correct,31.443,correct,14.173,correct,29.016,correct,14.173
+Printed,medium,medium_0033_20261012_233936.png,EVENT2026-0149,640,480,132.5,none,False,correct,26.533,correct,12.873,correct,27.32,correct,14.009,correct,24.561,correct,14.009
+Printed,medium,medium_0034_20261012_233948.png,EVENT2026-0146,640,480,134.6,none,False,correct,26.405,correct,13.075,correct,25.264,correct,19.601,correct,20.49,correct,19.601
+Printed,medium,medium_0035_20261012_234000.png,EVENT2026-0147,640,480,138.5,none,False,correct,26.622,correct,15.003,correct,28.088,correct,14.374,correct,32.929,correct,14.374
+Printed,medium,medium_0036_20261012_234023.png,EVENT2026-0148,640,480,138.5,none,False,correct,49.008,correct,23.218,correct,35.401,correct,22.307,correct,29.966,correct,22.307
+Printed,medium,medium_0037_20261012_234034.png,EVENT2026-0143,640,480,129.7,none,False,correct,90.837,correct,37.467,correct,32.993,correct,18.662,correct,26.405,correct,18.662
+Printed,medium,medium_0038_20261012_234044.png,EVENT2026-0138,640,480,137.2,none,False,correct,35.099,correct,19.947,correct,27.265,correct,16.637,correct,22.832,correct,16.637
+Printed,medium,medium_0039_20261012_234053.png,EVENT2026-0137,640,480,138.6,none,False,correct,26.832,correct,18.627,correct,35.357,correct,19.588,correct,31.591,correct,19.588
+Printed,medium,medium_0040_20261012_234102.png,EVENT2026-0140,640,480,143.3,none,False,correct,37.852,correct,20.058,correct,39.621,correct,21.679,correct,32.655,correct,21.679
+Printed,medium,medium_0041_20261012_234111.png,EVENT2026-0132,640,480,139.9,none,False,correct,25.499,correct,18.783,correct,28.417,correct,16.163,correct,20.674,correct,16.163
+Printed,medium,medium_0042_20261012_234124.png,EVENT2026-0136,640,480,143.6,none,False,correct,28.122,correct,16.382,correct,28.221,correct,20.507,correct,20.451,correct,20.507
+Printed,medium,medium_0043_20261012_234135.png,EVENT2026-0135,640,480,131.9,none,False,correct,31.479,correct,18.719,correct,27.927,correct,14.713,correct,20.325,correct,14.713
+Printed,medium,medium_0044_20261012_234142.png,EVENT2026-0139,640,480,141.2,none,False,correct,28.186,correct,13.833,correct,29.57,correct,15.186,correct,18.435,correct,15.186
+Printed,medium,medium_0045_20261012_234151.png,EVENT2026-0142,640,480,142.4,none,False,correct,26.719,correct,13.537,correct,25.087,correct,14.479,correct,24.38,correct,14.479
+Printed,medium,medium_0046_20261012_234159.png,EVENT2026-0141,640,480,136.3,none,False,miss,24.607,correct,13.268,miss,24.704,correct,18.619,correct,24.056,correct,18.619
+Printed,medium,medium_0047_20261012_234216.png,EVENT2026-0102,640,480,133.1,none,False,correct,25.766,correct,12.658,correct,23.965,correct,16.219,correct,19.485,correct,16.219
+Printed,medium,medium_0048_20261012_234241.png,EVENT2026-0104,640,480,139.9,none,False,correct,21.394,correct,20.685,correct,23.825,correct,14.255,correct,18.11,correct,14.255
+Printed,medium,medium_0049_20261012_234249.png,EVENT2026-0103,640,480,136.1,none,False,correct,25.797,correct,17.569,correct,26.995,correct,13.791,correct,19.023,correct,13.791
+Printed,medium,medium_0050_20261012_234300.png,EVENT2026-0106,640,480,142.5,none,False,correct,31.63,correct,13.642,correct,30.692,correct,14.623,correct,23.892,correct,14.623
+Printed,medium,medium_0051_20261012_234331.png,EVENT2026-0107,640,480,140.2,none,False,correct,29.004,correct,13.964,correct,22.411,correct,16.51,correct,17.678,correct,16.51
+Printed,high,high_0001_20261012_234849.png,EVENT2026-0107,640,480,136.1,none,False,correct,22.077,correct,16.302,correct,23.722,correct,13.721,correct,20.324,correct,13.721
+Printed,high,high_0002_20261012_234857.png,EVENT2026-0106,640,480,135.8,none,False,correct,24.556,correct,12.4,correct,24.592,correct,13.319,correct,21.809,correct,13.319
+Printed,high,high_0003_20261012_234905.png,EVENT2026-0103,640,480,140.2,none,False,correct,26.938,correct,13.412,correct,25.336,correct,16.454,correct,25.621,correct,16.454
+Printed,high,high_0004_20261012_234912.png,EVENT2026-0104,640,480,142.5,none,False,correct,23.15,correct,15.438,correct,23.972,correct,14.604,correct,18.906,correct,14.604
+Printed,high,high_0005_20261012_234918.png,EVENT2026-0102,640,480,141.5,none,False,correct,25.002,correct,15.567,correct,24.965,correct,13.812,correct,23.907,correct,13.812
+Printed,high,high_0006_20261012_234926.png,EVENT2026-0141,640,480,140.9,none,False,correct,24.896,correct,14.205,correct,33.455,correct,27.688,correct,33.449,correct,27.688
+Printed,high,high_0007_20261012_234934.png,EVENT2026-0142,640,480,142.1,none,False,correct,33.755,correct,22.902,correct,36.507,correct,18.955,correct,33.574,correct,18.955
+Printed,high,high_0008_20261012_234941.png,EVENT2026-0139,640,480,140.8,none,False,correct,30.648,correct,16.002,correct,39.469,correct,26.088,correct,24.821,correct,26.088
+Printed,high,high_0009_20261012_234948.png,EVENT2026-0135,640,480,139.1,none,False,correct,26.974,correct,17.757,correct,36.71,correct,19.054,correct,28.918,correct,19.054
+Printed,high,high_0010_20261012_234956.png,EVENT2026-0136,640,480,138.2,none,False,correct,30.346,correct,21.816,correct,34.741,correct,23.851,correct,27.059,correct,23.851
+Printed,high,high_0011_20261012_235002.png,EVENT2026-0132,640,480,145.2,none,False,correct,34.677,correct,22.344,correct,36.912,correct,27.602,correct,32.687,correct,27.602
+Printed,high,high_0012_20261012_235007.png,EVENT2026-0140,640,480,142.7,none,False,correct,41.274,correct,31.89,correct,45.477,correct,25.95,correct,31.171,correct,25.95
+Printed,high,high_0013_20261012_235012.png,EVENT2026-0137,640,480,136.7,none,False,correct,45.341,correct,27.261,correct,46.904,correct,22.86,correct,35.019,correct,22.86
+Printed,high,high_0014_20261012_235018.png,EVENT2026-0138,640,480,140.3,none,False,correct,32.487,correct,20.713,correct,38.726,correct,24.663,correct,37.202,correct,24.663
+Printed,high,high_0015_20261012_235026.png,EVENT2026-0143,640,480,136.2,none,False,correct,41.071,correct,30.533,correct,47.296,correct,30.116,correct,39.667,correct,30.116
+Printed,high,high_0016_20261012_235036.png,EVENT2026-0148,640,480,136.9,none,False,correct,48.049,correct,27.979,correct,39.704,correct,24.316,correct,38.486,correct,24.316
+Printed,high,high_0017_20261012_235045.png,EVENT2026-0147,640,480,137.4,none,False,correct,55.248,correct,29.621,correct,48.875,correct,30.491,correct,37.695,correct,30.491
+Printed,high,high_0018_20261012_235052.png,EVENT2026-0146,640,480,144.0,none,False,correct,49.984,correct,27.659,correct,42.397,correct,27.818,correct,35.205,correct,27.818
+Printed,high,high_0019_20261012_235100.png,EVENT2026-0149,640,480,140.2,none,False,correct,53.199,correct,29.155,correct,53.213,correct,30.164,correct,41.929,correct,30.164
+Printed,high,high_0020_20261012_235106.png,EVENT2026-0150,640,480,135.8,none,False,correct,44.101,correct,26.204,correct,45.535,correct,21.042,correct,34.557,correct,21.042
+Printed,high,high_0021_20261012_235112.png,EVENT2026-0101,640,480,138.6,none,False,correct,38.629,correct,23.387,correct,42.281,correct,28.142,correct,29.341,correct,28.142
+Printed,high,high_0022_20261012_235120.png,EVENT2026-0145,640,480,132.8,none,False,correct,46.625,correct,27.537,correct,42.205,correct,22.448,correct,44.847,correct,22.448
+Printed,high,high_0023_20261012_235126.png,EVENT2026-0144,640,480,137.2,none,False,correct,44.668,correct,20.812,correct,36.334,correct,23.953,correct,31.629,correct,23.953
+Printed,high,high_0024_20261012_235132.png,EVENT2026-0134,640,480,143.0,none,False,correct,42.981,correct,22.064,correct,43.105,correct,24.437,correct,35.579,correct,24.437
+Printed,high,high_0025_20261012_235138.png,EVENT2026-0131,640,480,138.2,none,False,correct,42.477,correct,26.31,correct,43.551,correct,27.711,correct,34.693,correct,27.711
+Printed,high,high_0026_20261012_235149.png,EVENT2026-0133,640,480,136.3,none,False,correct,35.626,correct,23.718,correct,38.285,correct,22.921,correct,36.465,correct,22.921
+Printed,high,high_0027_20261012_235200.png,EVENT2026-0129,640,480,140.2,none,False,correct,35.904,correct,21.41,correct,46.809,correct,26.084,correct,35.721,correct,26.084
+Printed,high,high_0028_20261012_235212.png,EVENT2026-0130,640,480,138.3,none,False,correct,37.02,correct,21.99,correct,38.401,correct,23.085,correct,33.101,correct,23.085
+Printed,high,high_0029_20261012_235228.png,EVENT2026-0128,640,480,134.3,none,False,correct,36.923,correct,24.289,correct,43.53,correct,21.381,correct,31.695,correct,21.381
+Printed,high,high_0030_20261012_235237.png,EVENT2026-0127,640,480,141.8,none,False,correct,40.084,correct,24.447,correct,42.904,correct,24.419,correct,34.2,correct,24.419
+Printed,high,high_0031_20261012_235245.png,EVENT2026-0125,640,480,142.5,none,False,correct,39.199,correct,23.938,correct,39.97,correct,28.457,correct,37.773,correct,28.457
+Printed,high,high_0032_20261012_235251.png,EVENT2026-0126,640,480,137.8,none,False,correct,44.181,correct,27.634,correct,41.276,correct,25.127,correct,38.334,correct,25.127
+Printed,high,high_0033_20261012_235258.png,EVENT2026-0124,640,480,138.5,none,False,correct,36.863,correct,22.355,correct,43.346,correct,22.013,correct,38.514,correct,22.013
+Printed,high,high_0034_20261012_235305.png,EVENT2026-0120,640,480,132.4,none,False,correct,37.426,correct,26.174,correct,35.637,correct,18.645,correct,30.245,correct,18.645
+Printed,high,high_0035_20261012_235315.png,EVENT2026-0123,640,480,145.9,none,False,correct,34.942,correct,22.728,correct,38.907,correct,20.395,correct,38.98,correct,20.395
+Printed,high,high_0036_20261012_235323.png,EVENT2026-0115,640,480,138.1,none,False,correct,32.658,correct,20.347,correct,33.103,correct,18.788,correct,34.177,correct,18.788
+Printed,high,high_0037_20261012_235332.png,EVENT2026-0117,640,480,143.6,none,False,correct,26.059,correct,19.493,correct,31.092,correct,18.817,correct,23.686,correct,18.817
+Printed,high,high_0038_20261012_235342.png,EVENT2026-0119,640,480,138.6,none,False,correct,27.008,correct,21.565,correct,29.848,correct,17.59,correct,25.599,correct,17.59
+Printed,high,high_0039_20261012_235358.png,EVENT2026-0121,640,480,138.4,none,False,correct,40.712,correct,23.474,correct,37.079,correct,20.326,correct,24.328,correct,20.326
+Printed,high,high_0040_20261012_235408.png,EVENT2026-0122,640,480,137.4,none,False,correct,31.448,correct,19.305,correct,36.357,correct,24.048,correct,34.49,correct,24.048
+Printed,high,high_0041_20261012_235418.png,EVENT2026-0118,640,480,138.8,none,False,correct,46.309,correct,28.313,correct,46.058,correct,29.228,correct,32.038,correct,29.228
+Printed,high,high_0042_20261012_235429.png,EVENT2026-0109,640,480,141.6,none,False,correct,36.115,correct,23.473,correct,39.116,correct,25.088,correct,33.233,correct,25.088
+Printed,high,high_0043_20261012_235439.png,EVENT2026-0105,640,480,137.5,none,False,correct,36.972,correct,22.724,correct,47.768,correct,23.529,correct,29.649,correct,23.529
+Printed,high,high_0044_20261012_235450.png,EVENT2026-0110,640,480,144.9,none,False,correct,35.949,correct,22.014,correct,38.284,correct,26.248,correct,38.456,correct,26.248
+Printed,high,high_0045_20261012_235501.png,EVENT2026-0113,640,480,146.0,none,False,correct,39.946,correct,18.322,correct,45.996,correct,19.766,correct,32.73,correct,19.766
+Printed,high,high_0046_20261012_235512.png,EVENT2026-0111,640,480,141.6,none,False,correct,41.29,correct,24.543,correct,38.684,correct,21.756,correct,32.749,correct,21.756
+Printed,high,high_0047_20261012_235522.png,EVENT2026-0108,640,480,142.4,none,False,correct,36.139,correct,30.704,correct,41.982,correct,26.756,correct,37.014,correct,26.756
+Printed,high,high_0048_20261012_235537.png,EVENT2026-0114,640,480,140.3,none,False,correct,57.438,correct,58.29,correct,62.286,correct,37.43,correct,32.083,correct,37.43
+Printed,high,high_0049_20261012_235548.png,EVENT2026-0112,640,480,137.2,none,False,correct,33.458,correct,26.84,correct,28.749,correct,22.35,correct,27.01,correct,22.35
+Printed,high,high_0050_20261012_235600.png,EVENT2026-0116,640,480,147.7,none,False,correct,41.924,correct,21.854,correct,38.648,correct,23.893,correct,35.53,correct,23.893
