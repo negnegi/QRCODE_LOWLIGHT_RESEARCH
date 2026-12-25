@@ -27,6 +27,8 @@ All latencies were measured on an Intel Core i7-7500U laptop CPU with 12 GB RAM 
 | **Proposed pipeline (v2)** | **100.0% (300/300)** | **14.1 ms** |
 | WeChat QR (deep learning) | 100.0% (300/300) | 19.1 ms |
 
+**QR-DN1.0 (Dataset C, n = 11,325)**, decode rate / mean latency: baseline 21.2% / 29.7 ms, proposed pipeline 20.9% / 24.4 ms, WeChat QR 54.4% / 163.2 ms. The dataset is available at https://data.mendeley.com/datasets/t2bdr663ms/2.
+
 **Six-reader run on Datasets B and D** (one run, readers interleaved per image, three warm-up runs; accuracy / mean latency). Dataset D is the 179 QR test images of the ZXing library, which have ground-truth text and played no part in development.
 
 | Method | D – ZXing (n = 179) | B1 screen (n = 150) | B2 printed (n = 150) | All (n = 479) |
@@ -48,6 +50,7 @@ src/
   evaluate_three_way.py   three-way evaluation on the screen-displayed codes (Group B1)
   evaluate_paper.py       three-way evaluation on the printed codes (Group B2)
   evaluate_cascade.py     six-reader evaluation on Datasets B and D (cascade and controls)
+  evaluate_qrdn.py        three-way evaluation on QR-DN1.0 (Dataset C)
   capture_and_decode.py   live camera tool used to capture the images
   generate_qr.py          generates the QR codes
 data/
@@ -62,6 +65,7 @@ data/
 results/
   paper/                  per-image results of the three methods on B2
   screen/                 per-image results of the three methods on B1
+  qrdn/                   per-image results of the three methods on QR-DN1.0
   cascade/                per-image results and printed summary of the six-reader run
 models/                   WeChat QR model files (third party, see models/SOURCE.md)
 figures/                  figures used in the paper
@@ -100,6 +104,7 @@ Run these from `qr-lowlight-routing_v3/`:
 python src/evaluate_three_way.py   # Group B1, screen-displayed codes
 python src/evaluate_paper.py       # Group B2, printed codes
 python src/evaluate_cascade.py     # Datasets B and D: six readers, McNemar and cluster bootstrap
+python src/evaluate_qrdn.py --data path/to/QR-DN1.0   # Dataset C (download from Mendeley Data)
 ```
 
 Each script prints accuracy and latency and writes per-image results to `results/`. Running a script overwrites the stored results with latencies from your own machine. Outputs in which OpenCV returns Shift-JIS text with the wrong character set are counted as `charset`, not as correct.
