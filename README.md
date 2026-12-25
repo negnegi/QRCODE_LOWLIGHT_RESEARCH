@@ -9,8 +9,6 @@ The system has two stages and runs on a CPU only, with no training.
 1. **First stage (proposed pipeline).** The mean grey level μ of each frame selects exactly one processing path. The frame is then downscaled so that its longer side is 320 px and decoded once with `cv2.QRCodeDetector`.
 2. **Second stage (cascade).** Only if the first stage returns nothing, the WeChat QR deep-learning reader is applied to the same 320-px frame.
 
-![Pipeline](figures/pipeline.png)
-
 | Mean grey level | Processing |
 |---|---|
 | μ > 100 | No enhancement |
@@ -41,6 +39,8 @@ All latencies were measured on an Intel Core i7-7500U laptop CPU with 12 GB RAM 
 | **Cascade (complete system)** | **86.0% / 25.8 ms** | **100.0% / 17.7 ms** | **100.0% / 18.5 ms** | **94.8% / 21.0 ms** |
 
 ## Repository structure
+
+Everything is in the folder `qr-lowlight-routing_v3/`:
 
 ```
 src/
@@ -115,7 +115,7 @@ If you use this code or data, please cite the paper (see `CITATION.cff`).
 
 ## License
 
-- Code: MIT License (`LICENSE`)
-- Captured images and CSV files in `data/`: CC BY 4.0 (`data/LICENSE`)
-- `models/`: third-party files, see `models/SOURCE.md`
+- Code: MIT License (`qr-lowlight-routing_v3/LICENSE`)
+- Captured images and CSV files in `data/`: CC BY 4.0 (`qr-lowlight-routing_v3/data/LICENSE`)
+- `models/`: third-party files, see `qr-lowlight-routing_v3/models/SOURCE.md`
 - ZXing test images: Apache License 2.0, not included in this repository
