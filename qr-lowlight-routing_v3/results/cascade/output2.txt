@@ -1,0 +1,91 @@
+comprehensive_test2.py | OpenCV 4.13.0 | Python 3.10.11 | Intel64 Family 6 Model 142 Stepping 9, GenuineIntel | Windows 10
+Testing 479 images ...
+  ... 100 images done
+  ... 200 images done
+  ... 300 images done
+  ... 400 images done
+
+Accuracy (%) and mean latency (ms) per group
+base = baseline, base320 = baseline + 320 px, propFull = proposed without downscaling, prop = proposed v2
+Dataset / group              N   base%     msbase320%     mspropFull%     ms   prop%     ms wechat%     ms hybrid%     ms fallbk%
+ZXing / qrcode-1            20    60.0   27.3    35.0   15.0    50.0   23.9    35.0   15.8   100.0   22.3   100.0   31.5    65.0
+ZXing / qrcode-2            35    37.1   18.4    37.1   13.5    37.1   18.3    37.1   13.9    60.0   19.5    60.0   22.2    37.1
+ZXing / qrcode-3            42    85.7   12.7    85.7   12.2    85.7   12.5    85.7   12.8    95.2   18.6    95.2   20.7    14.3
+ZXing / qrcode-4            48    39.6   12.2    39.6   11.8    39.6   11.5    39.6   11.9    83.3   19.6    83.3   28.2    60.4
+ZXing / qrcode-5            19    73.7   11.3    73.7   11.3    73.7   11.5    73.7   11.6   100.0   14.7   100.0   20.4    26.3
+ZXing / qrcode-6            15    66.7   26.1     6.7   11.1    53.3   24.0     6.7   14.3   100.0   33.0    93.3   39.6    93.3
+ZXing TOTAL                179    58.1   16.3    50.3   12.5    55.9   15.5    50.3   13.1    86.6   20.3    86.0   25.8    44.7
+
+Screen / high               50    98.0   26.8   100.0   15.1    98.0   27.4   100.0   17.6   100.0   21.7   100.0   17.6     0.0
+Screen / low                50    98.0   28.7   100.0   16.5   100.0   30.2   100.0   18.5   100.0   25.4   100.0   18.5     0.0
+Screen / medium             50   100.0   25.8    94.0   14.5   100.0   26.1   100.0   16.9   100.0   22.7   100.0   16.9     0.0
+Screen TOTAL               150    98.7   27.1    98.0   15.4    99.3   27.9   100.0   17.7   100.0   23.2   100.0   17.7     0.0
+
+Printed / high              50   100.0   37.4   100.0   23.6   100.0   39.2   100.0   23.3   100.0   32.5   100.0   23.3     0.0
+Printed / low               50   100.0   27.5   100.0   15.3   100.0   25.4   100.0   16.3   100.0   20.3   100.0   16.3     0.0
+Printed / medium            50    98.0   28.7   100.0   15.8    98.0   26.4   100.0   15.8   100.0   22.3   100.0   15.8     0.0
+Printed TOTAL              150    99.3   31.2   100.0   18.2    99.3   30.4   100.0   18.5   100.0   25.0   100.0   18.5     0.0
+
+ALL DATASETS               479    83.7   24.3    80.8   15.2    83.1   24.0    81.4   16.2    95.0   22.7    94.8   21.0    16.7
+
+Outcome counts (correct / charset / wrong / miss / enc_error):
+  baseline      401 / 9 / 0 / 67 / 2
+  baseline_320  387 / 9 / 0 / 81 / 2
+  proposed_full 398 / 9 / 0 / 70 / 2
+  proposed      390 / 9 / 0 / 78 / 2
+  wechat        455 / 0 / 0 / 11 / 13
+  hybrid        454 / 9 / 0 / 12 / 4
+
+Latency over all images (ms): mean / median / p95 / max
+  baseline          24.3    24.9    41.1    106.7
+  baseline_320      15.2    14.0    23.7     58.3
+  proposed_full     24.0    25.0    42.2    106.7
+  proposed          16.2    15.6    24.5     38.3
+  wechat            22.7    21.1    39.8    215.3
+  hybrid            21.0    16.9    50.4    172.7
+
+Routing path taken by the proposed pipeline:
+  ZXing    none 145, clahe 20, gamma_clahe 14
+  Screen   none 14, clahe 136, gamma_clahe 0
+  Printed  none 150, clahe 0, gamma_clahe 0
+
+McNemar exact test per dataset (b = only first correct, c = only second correct)
+and 95% cluster-bootstrap CI of the accuracy difference, resampling whole codes:
+  [ZXing]  n = 179 images, 48 codes
+         proposed vs baseline      b =   0, c =  14, p = 0.0001221, diff CI [-19.1, +0.0] pp
+     baseline_320 vs baseline      b =   0, c =  14, p = 0.0001221, diff CI [-19.1, +0.0] pp
+         proposed vs baseline_320  b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+    proposed_full vs baseline      b =   0, c =   4, p = 0.125, diff CI [-5.9, +0.0] pp
+           hybrid vs wechat        b =   0, c =   1, p = 1, diff CI [-1.8, +0.0] pp
+           hybrid vs proposed      b =  64, c =   0, p = 1.084e-19, diff CI [+21.7, +51.5] pp
+           wechat vs proposed      b =  65, c =   0, p = 5.421e-20, diff CI [+21.8, +52.9] pp
+  [Screen]  n = 150 images, 52 codes
+         proposed vs baseline      b =   2, c =   0, p = 0.5, diff CI [+0.0, +3.3] pp
+     baseline_320 vs baseline      b =   2, c =   3, p = 1, diff CI [-3.4, +2.1] pp
+         proposed vs baseline_320  b =   3, c =   0, p = 0.25, diff CI [+0.0, +4.5] pp
+    proposed_full vs baseline      b =   1, c =   0, p = 1, diff CI [+0.0, +2.0] pp
+           hybrid vs wechat        b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+           hybrid vs proposed      b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+           wechat vs proposed      b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+  [Printed]  n = 150 images, 50 codes
+         proposed vs baseline      b =   1, c =   0, p = 1, diff CI [+0.0, +2.0] pp
+     baseline_320 vs baseline      b =   1, c =   0, p = 1, diff CI [+0.0, +2.0] pp
+         proposed vs baseline_320  b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+    proposed_full vs baseline      b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+           hybrid vs wechat        b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+           hybrid vs proposed      b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+           wechat vs proposed      b =   0, c =   0, p = 1, diff CI [+0.0, +0.0] pp
+  [ALL]  n = 479 images, 100 codes
+         proposed vs baseline      b =   3, c =  14, p = 0.01273, diff CI [-6.6, +0.8] pp
+     baseline_320 vs baseline      b =   3, c =  17, p = 0.002577, diff CI [-7.4, +0.2] pp
+         proposed vs baseline_320  b =   3, c =   0, p = 0.25, diff CI [+0.0, +1.4] pp
+    proposed_full vs baseline      b =   1, c =   4, p = 0.375, diff CI [-2.0, +0.4] pp
+           hybrid vs wechat        b =   0, c =   1, p = 1, diff CI [-0.7, +0.0] pp
+           hybrid vs proposed      b =  64, c =   0, p = 1.084e-19, diff CI [+6.9, +19.9] pp
+           wechat vs proposed      b =  65, c =   0, p = 5.421e-20, diff CI [+6.9, +20.4] pp
+
+Decoder errors: {'wechat': 13, 'hybrid': 4, 'baseline': 2, 'baseline_320': 2, 'proposed_full': 2, 'proposed': 2}
+
+Per-image results saved to C:\Users\ASUS\Desktop\Springer\edition Co Supervisor\QRDN_Test\comprehensive_results2.csv
+openpyxl not installed - Excel file skipped (pip install openpyxl). The CSV opens in Excel too.
+Screen output saved to C:\Users\ASUS\Desktop\Springer\edition Co Supervisor\QRDN_Test\output2.txt
