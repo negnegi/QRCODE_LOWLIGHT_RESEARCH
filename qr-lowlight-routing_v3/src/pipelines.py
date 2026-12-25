@@ -103,3 +103,26 @@ def detect_wechat(detector, img):
     res, _ = detector.detectAndDecode(img)
     lat = (time.perf_counter() - t0) * 1000.0
     return (res[0] if res else ""), lat
+
+
+# ---------- Method 4: classical-first cascade (complete system in the paper) ----------
+def detect_cascade(wechat_detector, img):
+    """Proposed pipeline first; only if it returns nothing, WeChat QR on the same 320-px frame.
+    Returns (decoded_text, latency_ms, used_fallback). End-to-end timing."""
+    t0 = time.perf_counter()
+    gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+    mean = float(np.mean(gray))
+    if mean > 100:
+        proc = img
+    elif mean > 40:
+        proc = cv2.cvtColor(CLAHE.apply(gray), cv2.COLOR_GRAY2BGR)
+    else:
+        proc = cv2.cvtColor(CLAHE.apply(cv2.LUT(gray, GAMMA_TABLE)), cv2.COLOR_GRAY2BGR)
+    small = _downscale(proc)
+    data, _, _ = DETECTOR.detectAndDecode(small)
+    used_fallback = False
+    if not data and wechat_detector is not None:
+        res, _ = wechat_detector.detectAndDecode(small)
+        data = res[0] if res else ""
+        used_fallback = True
+    return data, (time.perf_counter() - t0) * 1000.0, used_fallback
